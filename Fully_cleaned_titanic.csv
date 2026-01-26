@@ -1,0 +1,2208 @@
+,gender,age,class,embarked,country,fare,survived
+0,Male,42.0,3rd,S,United States,7.11,No
+1,Male,13.0,3rd,S,United States,20.05,No
+2,Male,16.0,3rd,S,United States,20.05,No
+3,Female,39.0,3rd,S,England,20.05,Yes
+4,Female,16.0,3rd,S,Norway,7.13,Yes
+5,Male,25.0,3rd,S,United States,7.13,Yes
+6,Male,30.0,2nd,C,France,24.0,No
+7,Female,28.0,2nd,C,France,24.0,Yes
+8,Male,27.0,3rd,C,Lebanon,18.15,Yes
+9,Male,20.0,3rd,S,Finland,7.18,Yes
+10,Male,30.0,3rd,S,Sweden,7.05,No
+11,Male,27.0,3rd,S,England,8.01,No
+12,Female,40.0,3rd,S,Sweden,9.09,No
+13,Male,0.8,3rd,S,England,9.07,Yes
+14,Female,18.0,3rd,S,England,9.07,Yes
+15,Male,35.0,2nd,S,England,13.0,No
+16,Male,25.0,3rd,S,England,7.17,No
+17,Male,19.0,3rd,S,Finland,7.18,No
+18,Male,24.0,3rd,S,Argentina,7.01,No
+19,Male,25.0,3rd,S,Argentina,7.01,No
+20,Female,29.0,1st,S,United States,211.6,Yes
+21,Male,39.0,3rd,S,England,8.01,No
+22,Male,0.9,1st,S,Canada,151.16,Yes
+23,Female,2.0,1st,S,Canada,151.16,No
+24,Male,30.0,1st,S,Canada,151.16,No
+25,Female,25.0,1st,S,United States,151.16,No
+26,Male,18.0,3rd,S,England,8.06,No
+27,Male,19.0,3rd,C,Lebanon,7.04,No
+28,Female,19.0,3rd,S,Denmark,7.17,Yes
+29,Male,33.0,3rd,S,Norway,22.1,No
+30,Male,47.0,1st,S,United States,26.11,Yes
+31,Male,4.0,3rd,S,Sweden,31.05,No
+32,Female,6.0,3rd,S,Sweden,31.05,No
+33,Female,2.0,3rd,S,Sweden,31.05,No
+34,Female,16.0,3rd,S,Finland,7.18,Yes
+35,Female,38.0,3rd,S,Sweden,7.15,No
+36,Female,9.0,3rd,S,Sweden,31.05,No
+37,Female,11.0,3rd,S,Sweden,31.05,No
+38,Male,39.0,3rd,S,Sweden,31.05,No
+39,Male,26.0,3rd,S,Sweden,7.15,No
+40,Female,39.0,3rd,S,Sweden,31.05,No
+41,Male,20.0,3rd,S,Sweden,7.17,No
+42,Male,17.0,2nd,S,Argentina,11.1,No
+43,Male,27.0,2nd,S,England,10.1,No
+44,Female,62.0,1st,C,United States,77.19,Yes
+45,Male,39.0,1st,B,Northern Ireland,,No
+46,Male,26.0,3rd,S,Bulgaria,7.17,No
+47,Female,36.0,2nd,S,England,26.0,Yes
+48,Male,31.0,2nd,S,England,26.0,No
+49,Female,53.0,1st,S,United States,51.09,Yes
+50,Male,25.0,3rd,S,Switzerland,17.16,No
+51,Female,18.0,3rd,S,Switzerland,17.16,No
+52,Male,25.0,3rd,S,Sweden,7.15,No
+53,Male,71.0,1st,C,Argentina,49.1,No
+54,Male,57.0,2nd,S,England,13.0,No
+55,Male,35.0,3rd,S,Argentina,7.01,No
+56,Male,5.0,3rd,S,Sweden,31.07,No
+57,Male,9.0,3rd,S,Sweden,31.07,No
+58,Male,3.0,3rd,S,Sweden,31.07,Yes
+59,Male,13.0,3rd,S,Sweden,31.07,No
+60,Female,5.0,3rd,S,Sweden,31.07,Yes
+61,Male,40.0,3rd,S,Sweden,31.07,No
+62,Male,23.0,3rd,S,Sweden,7.15,Yes
+63,Female,38.0,3rd,S,Sweden,31.07,Yes
+64,Female,45.0,3rd,C,Lebanon,7.04,Yes
+65,Male,23.0,3rd,S,Argentina,7.01,No
+66,Male,47.0,1st,C,United States,247.1,No
+67,Female,18.0,1st,C,United States,247.1,Yes
+68,Female,17.0,3rd,C,Lebanon,14.09,No
+69,Male,27.0,3rd,C,Canada,7.04,No
+70,Female,24.0,1st,C,France,69.06,Yes
+71,Male,23.0,3rd,S,Sweden,7.17,No
+72,Female,15.0,3rd,C,Lebanon,7.04,Yes
+73,Male,32.0,3rd,S,Finland,15.17,No
+74,Female,33.0,3rd,S,Finland,15.17,Yes
+75,Female,3.0,3rd,C,Lebanon,19.05,Yes
+76,Female,0.8,3rd,C,Lebanon,19.05,Yes
+77,Female,5.0,3rd,C,Lebanon,19.05,Yes
+78,Female,23.0,3rd,C,Lebanon,19.05,Yes
+79,Female,18.0,3rd,S,England,8.01,Yes
+80,Male,40.0,3rd,C,Lebanon,7.04,No
+81,Male,18.0,2nd,S,England,11.1,No
+82,Male,22.0,2nd,S,Channel Islands,10.1,No
+83,Male,26.0,3rd,S,Bosnia,7.17,No
+84,Female,36.0,2nd,S,England,13.0,Yes
+85,Male,28.0,2nd,S,England,10.1,No
+86,Female,31.0,3rd,S,Hungary,8.13,Yes
+87,Female,18.0,3rd,C,Lebanon,14.09,No
+88,Female,45.0,3rd,C,Lebanon,14.09,No
+89,Female,27.0,1st,S,,78.17,Yes
+90,Male,47.0,1st,S,England,30.0,Yes
+91,Female,30.0,3rd,Q,Ireland,7.17,No
+92,Male,22.0,3rd,S,England,8.01,No
+93,Female,32.0,1st,C,Italy,76.05,Yes
+94,Male,52.0,2nd,S,England,12.1,No
+95,Male,23.0,3rd,S,Bulgaria,7.17,No
+96,Male,60.0,1st,C,United States,25.18,No
+97,Male,24.0,1st,C,Canada,247.1,No
+98,Female,50.0,1st,C,Canada,247.1,Yes
+99,Male,32.0,2nd,S,England,26.0,Yes
+100,Female,22.0,2nd,S,England,26.0,Yes
+101,Male,36.0,1st,S,Canada,75.04,No
+102,Male,44.0,2nd,S,England,26.0,No
+103,Male,20.0,3rd,S,England,8.01,No
+104,Male,1.0,2nd,S,India,39.0,Yes
+105,Female,4.0,2nd,S,India,39.0,Yes
+106,Female,12.0,2nd,S,India,39.0,Yes
+107,Female,35.0,2nd,S,United States,39.0,Yes
+108,Male,37.0,1st,S,United States,52.11,Yes
+109,Female,46.0,1st,S,United States,52.11,Yes
+110,Male,34.0,2nd,S,England,13.0,Yes
+111,Male,26.0,1st,C,United States,30.0,Yes
+112,Male,26.0,3rd,S,Sweden,7.15,No
+113,Female,19.0,2nd,S,United States,13.0,Yes
+114,Male,22.0,3rd,S,Finland,9.07,No
+115,Male,23.0,2nd,S,England,13.0,No
+116,Female,39.0,1st,C,United States,63.07,Yes
+117,Female,46.0,1st,C,,247.1,Yes
+118,Male,32.0,3rd,S,,56.09,Yes
+119,Female,31.0,1st,S,England,221.15,Yes
+120,Male,21.0,3rd,S,Norway,7.15,No
+121,Male,24.0,1st,C,,26.0,No
+122,Male,25.0,1st,C,United States,91.01,Yes
+123,Female,19.0,1st,C,United States,91.01,Yes
+124,Male,18.0,3rd,S,Sweden,7.15,No
+125,Male,28.0,1st,S,Sweden,26.11,Yes
+126,Male,45.0,1st,S,United States,35.1,No
+127,Male,39.0,1st,C,United States,31.0,Yes
+128,Female,30.0,1st,S,United States,164.17,Yes
+129,Female,61.0,1st,S,England,26.11,Yes
+130,Male,41.0,1st,S,England,26.11,No
+131,Male,26.0,3rd,S,,7.17,No
+132,Male,25.0,2nd,S,United States,13.0,No
+133,Female,40.0,3rd,Q,Ireland,7.15,No
+134,Male,42.0,3rd,Q,Ireland,15.1,No
+135,Female,32.0,3rd,Q,Ireland,15.1,No
+136,Female,45.0,1st,C,United States,262.07,Yes
+137,Male,26.0,3rd,S,Wales,16.02,No
+138,Male,42.0,2nd,S,,13.0,No
+139,Female,22.0,1st,S,England,55.0,Yes
+140,Male,30.0,2nd,S,United States,13.0,No
+141,Female,22.0,3rd,Q,Ireland,7.14,Yes
+142,Male,41.0,1st,S,United States,30.1,No
+143,Female,20.0,3rd,S,Sweden,7.17,No
+144,Male,24.0,2nd,S,England,,No
+145,Male,48.0,1st,C,United States,50.09,No
+146,Male,29.0,3rd,S,England,7.0,No
+147,Male,23.0,3rd,S,England,7.05,No
+148,Male,37.0,1st,S,United States,26.11,Yes
+149,Male,46.0,1st,C,United States,39.12,No
+150,Male,20.0,2nd,S,France,,No
+151,Male,32.0,2nd,S,,13.0,No
+152,Male,22.0,3rd,S,Sweden,7.15,No
+153,Male,40.0,3rd,S,England,8.01,No
+154,Female,18.0,2nd,S,England,13.0,Yes
+155,Female,15.0,2nd,S,South Africa,39.0,Yes
+156,Female,59.0,1st,S,United States,51.09,Yes
+157,Female,40.0,2nd,S,South Africa,39.0,Yes
+158,Female,44.0,1st,C,United States,27.14,Yes
+159,Male,60.0,2nd,S,South Africa,39.0,No
+160,Female,20.0,2nd,S,Sweden,26.0,Yes
+161,Male,25.0,2nd,S,Sweden,26.0,No
+162,Female,22.0,3rd,Q,Ireland,7.05,No
+163,Male,21.0,3rd,Q,Ireland,7.15,Yes
+164,Female,58.0,1st,C,India,76.05,Yes
+165,Male,7.0,3rd,C,Lebanon,15.04,No
+166,Female,10.0,3rd,C,Lebanon,15.04,No
+167,Female,40.0,3rd,C,Lebanon,15.04,No
+168,Male,19.0,3rd,Q,Ireland,6.15,No
+169,Female,41.0,1st,C,,134.1,Yes
+170,Female,17.0,3rd,Q,Ireland,7.17,No
+171,Female,36.0,2nd,S,England,13.0,Yes
+172,Male,26.0,2nd,S,England,13.0,No
+173,Male,21.0,3rd,C,Lebanon,7.04,No
+174,Male,46.0,1st,S,United States,26.11,No
+175,Male,42.0,2nd,S,England,13.0,No
+176,Female,40.0,2nd,S,United States,13.0,Yes
+177,Female,21.0,3rd,S,Croatia,8.13,No
+178,Female,30.0,3rd,S,Croatia,8.13,No
+179,Male,18.0,3rd,S,Croatia,8.13,No
+180,Male,38.0,3rd,S,Croatia,8.13,No
+181,Male,28.0,1st,S,Scotland,31.0,No
+182,Male,42.0,1st,S,United States,26.05,Yes
+183,Male,0.8,2nd,S,Siam,29.0,Yes
+184,Male,26.0,2nd,S,Siam,29.0,Yes
+185,Female,28.0,2nd,S,United States,29.0,Yes
+186,Male,17.0,3rd,S,Croatia,8.13,No
+187,Male,17.0,3rd,S,Croatia,8.13,No
+188,Female,35.0,2nd,S,England,21.0,Yes
+189,Male,21.0,2nd,B,Northern Ireland,,No
+190,Female,22.0,3rd,Q,Ireland,7.15,No
+191,Male,21.0,3rd,Q,Ireland,7.15,No
+192,Female,52.0,1st,C,United States,27.08,Yes
+193,Male,29.0,3rd,S,England,8.01,No
+194,Male,28.0,3rd,C,Canada,14.09,No
+195,Female,18.0,3rd,C,Lebanon,14.09,No
+196,Male,19.0,2nd,S,England,13.0,No
+197,Female,58.0,1st,C,United States,512.06,Yes
+198,Male,36.0,1st,C,United States,512.06,Yes
+199,Male,28.0,3rd,S,Sweden,7.15,No
+200,Male,24.0,3rd,S,Sweden,7.17,No
+201,Male,33.0,1st,S,United States,5.0,No
+202,Male,17.0,1st,S,Uruguay,47.02,No
+203,Male,27.0,1st,S,Uruguay,47.02,No
+204,Female,45.0,3rd,Q,Ireland,7.15,No
+205,Male,54.0,2nd,S,England,26.0,No
+206,Male,11.0,1st,S,United States,120.0,Yes
+207,Female,13.0,1st,S,United States,120.0,Yes
+208,Female,45.0,2nd,S,England,26.0,No
+209,Female,36.0,1st,S,United States,120.0,Yes
+210,Male,36.0,1st,S,United States,120.0,Yes
+211,Male,28.0,3rd,S,England,7.05,No
+212,Male,49.0,1st,S,United States,26.0,No
+213,Female,36.0,1st,C,United States,27.14,Yes
+214,Female,25.0,1st,S,United States,78.17,Yes
+215,Male,36.0,1st,S,England,78.17,No
+216,Male,24.0,3rd,S,,8.01,No
+217,Male,46.0,1st,S,United States,61.03,No
+218,Female,47.0,1st,S,United States,61.03,Yes
+219,Male,27.0,1st,S,United States,53.02,Yes
+220,Female,32.0,1st,S,United States,53.02,Yes
+221,Male,52.0,2nd,S,United States,13.1,No
+222,Male,37.0,2nd,S,England,26.0,No
+223,Female,29.0,2nd,S,England,26.0,No
+224,Male,20.0,3rd,Q,Ireland,7.14,No
+225,Female,36.0,1st,C,,262.07,Yes
+226,Female,30.0,1st,S,England,86.1,Yes
+227,Male,45.0,1st,C,Belgium,29.14,Yes
+228,Female,48.0,1st,S,England,55.0,Yes
+229,Male,32.0,3rd,S,,56.09,Yes
+230,Male,43.0,1st,B,Scotland,,No
+231,Male,29.0,3rd,S,England,8.01,No
+232,Female,25.0,2nd,S,England,30.0,Yes
+233,Female,52.0,2nd,S,England,30.0,Yes
+234,Male,26.0,3rd,C,,14.09,No
+235,Male,21.0,3rd,C,,14.09,No
+236,Male,29.0,2nd,S,England,26.0,No
+237,Male,28.0,2nd,S,England,,No
+238,Female,28.0,2nd,S,England,27.0,Yes
+239,Female,26.0,1st,C,United States,136.15,Yes
+240,Male,27.0,1st,C,United States,136.15,No
+241,Female,22.0,1st,S,England,151.16,Yes
+242,Male,40.0,1st,S,United States,52.0,No
+243,Male,20.0,3rd,S,,7.01,No
+244,Male,18.0,3rd,S,England,8.01,Yes
+245,Male,24.0,3rd,Q,Ireland,7.05,No
+246,Male,24.0,3rd,S,Bulgaria,7.17,No
+247,Male,29.0,2nd,S,England,10.1,No
+248,Male,27.0,2nd,S,Finland,13.0,No
+249,Male,25.0,2nd,S,England,10.1,Yes
+250,Male,37.0,1st,S,Ireland,25.11,No
+251,Female,8.0,2nd,S,England,26.05,Yes
+252,Male,31.0,2nd,S,England,26.05,No
+253,Female,30.0,2nd,S,England,26.05,Yes
+254,Male,36.0,3rd,S,Bulgaria,7.17,No
+255,Female,39.0,1st,C,United States,83.03,Yes
+256,Male,37.0,1st,C,United States,83.03,No
+257,Female,64.0,1st,C,United States,83.03,Yes
+258,Male,31.0,3rd,Q,United States,7.14,No
+259,Male,40.0,3rd,Q,Ireland,7.15,No
+260,Female,23.0,3rd,Q,Ireland,7.15,Yes
+261,Female,41.0,3rd,Q,Ireland,7.12,No
+262,Male,66.0,3rd,Q,Ireland,7.15,No
+263,Male,43.0,3rd,S,,8.01,No
+264,Female,22.0,2nd,S,England,10.1,Yes
+265,Female,30.0,2nd,S,United States,13.0,No
+266,Female,32.0,2nd,S,,21.0,No
+267,Male,35.0,3rd,S,Croatia,7.17,No
+268,Male,27.0,3rd,S,Hungary,7.17,No
+269,Male,19.0,3rd,S,Hungary,7.17,No
+270,Male,30.0,3rd,S,Poland,8.01,No
+271,Female,55.0,1st,S,United States,25.14,Yes
+272,Female,16.0,3rd,Q,Ireland,7.15,Yes
+273,Male,21.0,2nd,S,England,11.1,No
+274,Male,3.0,3rd,S,England,15.18,Yes
+275,Male,9.0,3rd,S,England,15.18,Yes
+276,Female,36.0,3rd,S,England,15.18,Yes
+277,Male,58.0,3rd,S,England,7.05,No
+278,Male,59.0,1st,S,United States,26.11,No
+279,Male,20.0,3rd,S,United States,8.03,No
+280,Female,16.0,3rd,S,United States,16.02,Yes
+281,Male,43.0,3rd,S,Australia,16.02,No
+282,Male,70.0,1st,S,United States,71.0,No
+283,Female,39.0,1st,S,United States,26.11,Yes
+284,Female,64.0,1st,S,United States,71.0,Yes
+285,Male,17.0,3rd,S,Croatia,8.13,No
+286,Male,39.0,1st,C,United States,71.05,No
+287,Female,35.0,1st,C,Peru,71.05,Yes
+288,Male,22.0,2nd,B,Northern Ireland,,No
+289,Male,28.0,3rd,C,,7.04,No
+290,Female,22.0,3rd,S,Sweden,10.1,No
+291,Male,45.0,3rd,S,,8.01,Yes
+292,Male,19.0,3rd,S,,10.03,No
+293,Female,33.0,3rd,Q,Ireland,6.19,Yes
+294,Male,29.0,3rd,Q,Ireland,7.15,Yes
+295,Male,51.0,1st,S,England,26.11,Yes
+296,Male,0.3,3rd,S,Sweden,14.08,No
+297,Male,34.0,3rd,S,Sweden,14.08,No
+298,Female,28.0,3rd,S,Sweden,14.08,No
+299,Male,27.0,1st,S,United States,30.1,Yes
+300,Female,36.0,1st,S,England,151.16,Yes
+301,Male,27.0,3rd,S,,7.17,No
+302,Female,27.0,1st,C,Canada,52.0,Yes
+303,Male,31.0,1st,C,Canada,52.0,No
+304,Male,8.0,2nd,S,England,36.15,Yes
+305,Male,24.0,3rd,S,England,24.03,No
+306,Male,19.0,2nd,S,England,73.1,No
+307,Male,22.0,3rd,S,Wales,8.01,No
+308,Male,22.0,3rd,S,England,24.03,No
+309,Male,17.0,3rd,S,England,8.01,No
+310,Female,48.0,2nd,S,England,36.15,Yes
+311,Female,28.0,2nd,S,England,13.0,Yes
+312,Female,34.0,3rd,S,England,16.02,Yes
+313,Male,32.0,3rd,S,England,16.02,No
+314,Male,18.0,2nd,S,England,73.1,No
+315,Male,1.0,3rd,S,England,20.11,Yes
+316,Female,0.2,3rd,S,England,20.11,Yes
+317,Male,25.0,3rd,S,England,20.11,No
+318,Female,32.0,3rd,S,England,20.11,Yes
+319,Male,25.0,3rd,S,Bosnia,7.17,No
+320,Female,24.0,2nd,C,Italy,27.14,Yes
+321,Male,29.0,2nd,C,Italy,27.14,No
+322,Male,36.0,3rd,S,United States,17.08,Yes
+323,Female,36.0,3rd,S,United States,17.08,Yes
+324,Male,30.0,3rd,S,Belgium,9.1,Yes
+325,Male,25.0,2nd,S,Channel Islands,31.1,No
+326,Male,30.0,3rd,S,,7.17,No
+327,Male,22.0,3rd,S,England,7.05,No
+328,Male,26.0,3rd,S,England,7.05,No
+329,Male,16.0,3rd,S,Belgium,9.1,No
+330,Female,19.0,3rd,Q,Ireland,7.17,Yes
+331,Male,18.0,2nd,S,England,73.1,No
+332,Male,31.0,1st,S,Canada,57.0,Yes
+333,Female,17.0,1st,S,United States,57.0,Yes
+334,Male,17.0,3rd,S,Croatia,7.17,No
+335,Male,42.0,3rd,S,Hungary,8.13,No
+336,Male,43.0,3rd,S,,7.17,No
+337,Male,52.0,1st,S,United States,81.17,Yes
+338,Male,4.0,1st,S,United States,81.17,Yes
+339,Female,34.0,1st,S,United States,81.17,Yes
+340,Female,18.0,2nd,S,England,23.0,Yes
+341,Female,34.0,2nd,S,England,23.0,Yes
+342,Female,21.0,3rd,Q,Ireland,7.15,No
+343,Male,37.0,3rd,Q,Ireland,7.15,No
+344,Male,18.0,3rd,S,England,8.01,Yes
+345,Male,22.0,3rd,Q,Ireland,8.09,No
+346,Female,48.0,1st,C,United States,106.08,Yes
+347,Female,27.0,1st,C,Canada,247.1,Yes
+348,Male,50.0,1st,C,United States,106.08,No
+349,Male,55.0,2nd,S,England,26.0,No
+350,Female,31.0,3rd,S,United States,12.09,Yes
+351,Female,28.0,3rd,Q,Ireland,7.15,No
+352,Male,33.0,3rd,C,Croatia,7.17,No
+353,Male,8.0,2nd,S,United States,32.1,Yes
+354,Male,42.0,2nd,S,England,32.1,No
+355,Female,34.0,2nd,S,United States,32.1,Yes
+356,Female,27.0,3rd,Q,Ireland,7.15,Yes
+357,Female,24.0,3rd,S,England,8.01,Yes
+358,Female,48.0,1st,C,England,56.18,Yes
+359,Male,49.0,1st,C,England,39.12,Yes
+360,Male,39.0,1st,C,United States,29.14,No
+361,Male,24.0,3rd,S,Channel Islands,7.11,Yes
+362,Female,27.0,2nd,C,Spain,13.17,Yes
+363,Female,30.0,2nd,C,Spain,13.17,Yes
+364,Male,65.0,3rd,Q,Ireland,7.15,No
+365,Male,23.0,3rd,S,United States,13.18,No
+366,Female,22.0,3rd,S,United States,13.18,Yes
+367,Female,23.0,1st,C,United States,83.03,Yes
+368,Male,18.0,3rd,S,Sweden,7.15,No
+369,Male,25.0,2nd,S,United States,13.0,No
+370,Male,16.0,3rd,S,Sweden,7.15,No
+371,Male,45.0,3rd,S,Sweden,6.19,No
+372,Male,29.0,3rd,C,,7.04,No
+373,Male,15.0,3rd,C,Lebanon,7.04,No
+374,Male,22.0,3rd,C,Lebanon,7.04,No
+375,Male,48.0,3rd,S,England,7.05,No
+376,Female,5.0,3rd,S,United States,12.09,Yes
+377,Male,21.0,2nd,S,Sweden,13.0,No
+378,Female,39.0,1st,C,United States,247.1,Yes
+379,Male,37.0,3rd,S,,7.01,No
+380,Female,54.0,1st,C,United States,78.05,Yes
+381,Female,36.0,1st,C,United States,31.13,No
+382,Male,38.0,3rd,S,England,15.02,No
+383,Male,18.0,2nd,S,Norway,13.0,No
+384,Male,46.0,3rd,S,England,7.05,No
+385,Male,26.0,3rd,Q,Ireland,7.15,No
+386,Male,49.0,1st,S,England,221.15,No
+387,Male,32.0,2nd,S,England,26.0,No
+388,Male,18.0,2nd,S,England,10.1,No
+389,Male,34.0,3rd,S,,7.01,Yes
+390,Male,18.0,3rd,S,Sweden,7.15,No
+391,Female,48.0,1st,C,United States,31.13,Yes
+392,Female,22.0,3rd,Q,Ireland,7.15,No
+393,Female,42.0,1st,C,United States,110.17,Yes
+394,Male,28.0,3rd,Q,Ireland,7.15,No
+395,Male,48.0,3rd,Q,Ireland,6.19,No
+396,Male,36.0,1st,S,Canada,26.05,Yes
+397,Male,19.0,3rd,Q,Ireland,7.17,No
+398,Male,20.0,3rd,Q,Ireland,7.15,No
+399,Male,32.0,3rd,S,,56.09,Yes
+400,Female,20.0,3rd,S,England,34.07,No
+401,Female,7.0,3rd,S,England,34.07,No
+402,Male,23.0,3rd,S,England,8.01,No
+403,Male,18.0,3rd,S,England,34.07,No
+404,Female,54.0,3rd,S,Scotland,34.07,No
+405,Male,14.0,3rd,S,England,34.07,No
+406,Male,30.0,1st,S,United States,27.15,No
+407,Female,24.0,1st,S,Canada,263.0,Yes
+408,Female,28.0,1st,S,Canada,263.0,Yes
+409,Female,23.0,1st,S,Canada,263.0,Yes
+410,Male,19.0,1st,S,Canada,263.0,No
+411,Male,64.0,1st,S,Canada,263.0,No
+412,Female,60.0,1st,S,Canada,263.0,Yes
+413,Male,28.0,3rd,Q,Ireland,7.15,No
+414,Male,38.0,2nd,S,United States,13.0,No
+415,Female,32.0,1st,C,England,56.18,Yes
+416,Male,37.0,1st,S,England,26.11,No
+417,Male,49.0,1st,S,United States,133.13,Yes
+418,Male,43.0,1st,C,United States,27.14,Yes
+419,Female,42.0,1st,S,United States,133.13,Yes
+420,Female,22.0,1st,C,Switzerland,49.1,Yes
+421,Male,60.0,1st,C,Switzerland,79.04,Yes
+422,Female,48.0,1st,C,Switzerland,79.04,Yes
+423,Male,39.0,2nd,B,England,,No
+424,Male,39.0,1st,S,England,,No
+425,Female,38.0,2nd,S,India,13.0,No
+426,Male,37.0,1st,S,England,53.02,No
+427,Female,35.0,1st,S,England,53.02,Yes
+428,Male,36.0,2nd,S,England,26.0,No
+429,Male,38.0,2nd,S,England,21.0,No
+430,Male,33.0,2nd,S,England,21.0,No
+431,Male,29.0,3rd,Q,Ireland,7.14,No
+432,Male,23.0,3rd,S,England,14.1,No
+433,Female,39.0,2nd,S,England,13.0,Yes
+434,Male,19.0,2nd,S,England,26.0,No
+435,Male,26.0,2nd,S,Channel Islands,10.1,No
+436,Male,47.0,1st,S,England,38.1,No
+437,Female,38.0,3rd,C,United States,7.04,Yes
+438,Male,21.0,3rd,C,Lebanon,7.04,No
+439,Male,0.0,3rd,C,Bulgaria,7.17,No
+440,Female,22.0,1st,C,United States,59.08,Yes
+441,Female,44.0,1st,C,United States,59.08,Yes
+442,Female,35.0,1st,S,,211.1,Yes
+443,Male,23.0,1st,C,,79.04,No
+444,Male,47.0,2nd,S,England,10.1,No
+445,Male,19.0,2nd,S,England,11.1,No
+446,Male,21.0,2nd,S,England,11.1,No
+447,Male,24.0,2nd,S,England,13.1,No
+448,Male,23.0,3rd,S,Wales,8.01,No
+449,Male,31.0,2nd,S,Ireland,13.0,No
+450,Male,24.0,2nd,S,England,13.0,No
+451,Female,17.0,3rd,Q,Ireland,7.14,Yes
+452,Male,30.0,2nd,S,Argentina,13.0,No
+453,Female,18.0,3rd,Q,Ireland,7.15,Yes
+454,Male,47.0,1st,C,United States,89.02,Yes
+455,Female,40.0,1st,C,United States,89.02,Yes
+456,Male,71.0,1st,C,United States,34.13,No
+457,Male,9.0,3rd,S,England,20.1,Yes
+458,Male,33.0,3rd,S,England,20.1,No
+459,Male,41.0,3rd,S,,7.17,No
+460,Female,31.0,3rd,S,England,20.1,Yes
+461,Male,9.0,3rd,S,England,46.18,No
+462,Male,1.0,3rd,S,England,46.18,No
+463,Male,11.0,3rd,S,England,46.18,No
+464,Female,10.0,3rd,S,England,46.18,No
+465,Female,16.0,3rd,S,England,46.18,No
+466,Male,14.0,3rd,S,England,46.18,No
+467,Male,42.0,3rd,S,England,46.18,No
+468,Female,43.0,3rd,S,England,46.18,No
+469,Male,53.0,1st,S,United States,28.1,Yes
+470,Female,19.0,1st,S,England,153.09,Yes
+471,Male,38.0,1st,S,Canada,30.0,No
+472,Female,59.0,1st,S,England,153.09,Yes
+473,Male,52.0,2nd,S,South Africa,13.0,No
+474,Female,45.0,1st,C,United States,63.07,Yes
+475,Male,23.0,1st,C,United States,63.07,Yes
+476,Male,20.0,Engineering Crew,S,England,,No
+477,Male,41.0,3rd,S,England,8.01,No
+478,Male,32.0,3rd,S,Norway,8.06,No
+479,Male,25.0,3rd,S,England,8.01,No
+480,Male,46.0,1st,C,France,79.04,No
+481,Male,19.0,3rd,S,Finland,9.16,No
+482,Male,37.0,3rd,S,Finland,7.18,No
+483,Male,28.0,3rd,S,Finland,7.18,No
+484,Male,19.0,3rd,S,Sweden,7.15,No
+485,Female,24.0,3rd,S,Switzerland,8.17,No
+486,Male,28.0,3rd,S,Norway,6.19,No
+487,Male,19.0,3rd,S,Norway,6.19,No
+488,Male,28.0,3rd,S,Finland,15.17,No
+489,Female,24.0,3rd,S,Finland,15.17,Yes
+490,Male,30.0,2nd,S,England,13.0,No
+491,Male,0.6,2nd,S,United States,14.1,Yes
+492,Female,23.0,2nd,S,United States,14.1,Yes
+493,Male,19.0,3rd,S,Belgium,9.1,No
+494,Male,27.0,3rd,C,Lebanon,7.04,Yes
+495,Male,18.0,3rd,C,Lebanon,7.04,No
+496,Male,35.0,3rd,C,Lebanon,7.04,No
+497,Male,41.0,3rd,S,United States,14.02,No
+498,Male,26.0,3rd,S,Denmark,7.17,No
+499,Male,21.0,3rd,S,Denmark,7.17,No
+500,Female,45.0,3rd,S,United States,14.02,Yes
+501,Male,45.0,2nd,S,United States,13.0,No
+502,Male,25.0,1st,C,United States,55.08,Yes
+503,Female,21.0,1st,C,United States,55.08,Yes
+504,Female,17.0,3rd,Q,Ireland,7.14,No
+505,Female,21.0,3rd,S,England,7.11,No
+506,Female,6.0,2nd,S,Scotland,33.0,Yes
+507,Male,48.0,1st,C,United States,76.14,Yes
+508,Female,49.0,1st,C,United States,76.14,Yes
+509,Male,39.0,2nd,S,Scotland,33.0,No
+510,Male,37.0,1st,S,England,42.08,No
+511,Male,62.0,2nd,S,England,10.1,Yes
+512,Male,45.0,1st,S,United States,83.09,No
+513,Female,35.0,1st,S,United States,83.09,Yes
+514,Male,45.0,2nd,S,England,10.1,No
+515,Male,46.0,1st,S,England,,No
+516,Male,33.0,2nd,S,England,,No
+517,Female,7.0,2nd,S,England,26.05,Yes
+518,Male,47.0,2nd,S,England,26.05,No
+519,Male,29.0,3rd,Q,Ireland,6.17,No
+520,Female,48.0,2nd,S,England,26.05,Yes
+521,Male,27.0,1st,C,Egypt,76.14,Yes
+522,Male,45.0,1st,S,England,30.0,Yes
+523,Female,24.0,1st,C,United States,83.03,Yes
+524,Male,55.0,1st,S,Canada,93.1,No
+525,Female,52.0,1st,S,Canada,93.1,Yes
+526,Male,42.0,1st,S,England,42.1,No
+527,Female,33.0,3rd,Q,Ireland,7.15,Yes
+528,Male,27.0,3rd,S,Sweden,6.19,Yes
+529,Male,24.0,3rd,S,,56.09,Yes
+530,Female,20.0,3rd,Q,Ireland,6.15,No
+531,Female,16.0,3rd,S,Finland,7.18,Yes
+532,Female,23.0,3rd,S,Finland,7.18,No
+533,Female,22.0,3rd,S,Sweden,8.19,Yes
+534,Male,30.0,3rd,S,Hungary,7.17,No
+535,Female,28.0,3rd,S,Sweden,7.15,No
+536,Female,21.0,3rd,Q,Ireland,7.15,No
+537,Female,24.0,2nd,S,England,65.0,Yes
+538,Female,24.0,2nd,S,England,65.0,Yes
+539,Male,50.0,2nd,S,England,65.0,No
+540,Female,50.0,2nd,S,India,65.0,Yes
+541,Female,56.0,2nd,S,India,16.0,Yes
+542,Male,24.0,2nd,S,England,73.1,No
+543,Male,30.0,2nd,S,England,73.1,No
+544,Male,21.0,2nd,S,England,73.1,No
+545,Male,44.0,1st,S,England,51.17,No
+546,Female,18.0,2nd,S,Finland,13.0,No
+547,Male,55.0,1st,S,England,50.0,No
+548,Female,17.0,1st,C,United States,57.19,Yes
+549,Female,44.0,1st,C,United States,57.19,Yes
+550,Female,2.0,3rd,S,Finland,12.05,Yes
+551,Female,22.0,3rd,S,Finland,12.05,Yes
+552,Female,20.0,2nd,S,England,23.0,Yes
+553,Male,24.0,2nd,S,England,11.1,No
+554,Male,36.0,2nd,S,England,13.0,No
+555,Female,54.0,2nd,S,England,23.0,Yes
+556,Male,50.0,2nd,S,England,13.0,No
+557,Female,51.0,1st,C,United States,77.19,Yes
+558,Female,29.0,2nd,S,England,26.0,Yes
+559,Male,44.0,2nd,S,England,26.0,No
+560,Male,43.0,3rd,S,Sweden,6.09,No
+561,Male,18.0,3rd,S,Norway,22.1,No
+562,Male,42.0,1st,S,United States,52.0,No
+563,Female,35.0,1st,S,United States,52.0,Yes
+564,Male,40.0,1st,S,United States,26.11,Yes
+565,Female,27.0,3rd,S,Finland,7.18,Yes
+566,Male,21.0,2nd,S,England,73.1,No
+567,Male,22.0,3rd,Q,,7.15,No
+568,Male,41.0,2nd,S,Japan,13.0,Yes
+569,Female,26.0,3rd,S,England,8.01,Yes
+570,Male,63.0,2nd,S,England,26.0,No
+571,Female,61.0,2nd,S,England,26.0,No
+572,Male,38.0,1st,S,United States,100.0,Yes
+573,Female,31.0,1st,S,United States,100.0,Yes
+574,Male,43.0,1st,C,United States,30.13,No
+575,Male,42.0,3rd,S,Norway,7.13,No
+576,Male,21.0,2nd,S,,,No
+577,Male,34.0,2nd,S,England,12.05,No
+578,Male,34.0,3rd,S,England,7.17,Yes
+579,Male,11.0,3rd,C,,18.15,No
+580,Female,18.0,3rd,C,Syria,7.04,Yes
+581,Male,33.0,3rd,C,Lebanon,14.09,No
+582,Female,39.0,1st,S,,80.0,Yes
+583,Female,17.0,2nd,S,Channel Islands,10.1,Yes
+584,Male,32.0,3rd,S,,7.17,No
+585,Female,17.0,3rd,S,United States,7.18,No
+586,Female,25.0,3rd,S,Finland,7.18,No
+587,Female,50.0,1st,C,United States,28.14,No
+588,Male,49.0,1st,S,England,,Yes
+589,Male,20.0,3rd,S,Bulgaria,7.17,No
+590,Female,16.0,3rd,C,,14.09,No
+591,Female,19.0,3rd,C,,14.09,No
+592,Female,24.0,2nd,S,England,27.0,Yes
+593,Male,42.0,2nd,S,South Africa,27.0,No
+594,Male,30.0,3rd,C,Croatia,7.17,Yes
+595,Male,21.0,3rd,S,Sweden,7.15,Yes
+596,Male,21.0,3rd,S,,7.01,No
+597,Male,46.0,2nd,S,Wales,15.0,No
+598,Male,24.0,2nd,S,England,31.1,No
+599,Male,21.0,2nd,S,England,31.1,No
+600,Male,32.0,2nd,S,England,10.1,No
+601,Male,20.0,3rd,S,Denmark,7.17,No
+602,Male,48.0,3rd,S,Denmark,7.01,No
+603,Male,17.0,3rd,S,Denmark,7.17,No
+604,Female,26.0,3rd,Q,Ireland,7.15,Yes
+605,Female,23.0,2nd,C,United States,13.15,Yes
+606,Male,29.0,3rd,S,Norway,8.02,Yes
+607,Male,34.0,3rd,S,Finland,6.09,No
+608,Male,22.0,3rd,S,Sweden,7.15,No
+609,Male,33.0,3rd,S,Sweden,8.13,No
+610,Male,31.0,3rd,S,United States,7.15,No
+611,Male,29.0,3rd,S,United States,7.17,No
+612,Male,26.0,3rd,S,Sweden,7.15,Yes
+613,Male,4.0,3rd,S,,11.02,Yes
+614,Female,1.0,3rd,S,,11.02,Yes
+615,Male,49.0,3rd,S,United States,,No
+616,Male,33.0,3rd,S,United States,7.15,No
+617,Female,26.0,3rd,S,,11.02,Yes
+618,Male,19.0,3rd,S,United States,,No
+619,Male,8.0,3rd,S,England,23.09,No
+620,Female,7.0,3rd,S,England,23.09,No
+621,Male,35.0,3rd,S,Scotland,23.09,No
+622,Female,36.0,3rd,S,Scotland,23.09,No
+623,Male,46.0,1st,S,United States,26.0,No
+624,Male,23.0,3rd,S,Bulgaria,7.17,No
+625,Male,25.0,3rd,S,Sweden,7.17,Yes
+626,Male,27.0,3rd,S,Sweden,7.17,No
+627,Male,39.0,3rd,C,Lebanon,7.04,No
+628,Male,50.0,1st,S,England,26.0,No
+629,Female,20.0,3rd,S,Finland,9.16,No
+630,Female,21.0,3rd,S,Finland,9.16,No
+631,Male,32.0,3rd,S,Finland,7.18,Yes
+632,Male,17.0,3rd,S,Finland,7.02,No
+633,Male,21.0,3rd,S,Norway,8.08,No
+634,Male,34.0,2nd,S,Russia,26.0,No
+635,Female,24.0,2nd,S,Russia,26.0,Yes
+636,Male,30.0,3rd,S,Hungary,7.17,No
+637,Male,21.0,3rd,S,Sweden,7.15,Yes
+638,Male,33.0,3rd,S,Sweden,7.17,No
+639,Male,22.0,3rd,S,Sweden,7.1,No
+640,Female,22.0,2nd,S,United States,21.0,No
+641,Female,5.0,3rd,C,Slovenia,13.08,Yes
+642,Male,39.0,3rd,C,United States,13.08,Yes
+643,Male,19.0,3rd,C,Greece,7.04,No
+644,Female,46.0,2nd,Q,Ireland,12.07,Yes
+645,Male,23.0,3rd,Q,Ireland,7.15,No
+646,Male,35.0,2nd,Q,Ireland,12.07,No
+647,Male,39.0,3rd,S,United States,7.05,No
+648,Male,33.0,1st,S,England,211.1,No
+649,Female,20.0,3rd,Q,Ireland,7.15,Yes
+650,Female,22.0,3rd,Q,Ireland,7.15,Yes
+651,Male,19.0,3rd,S,Scotland,8.01,No
+652,Male,44.0,3rd,Q,Ireland,7.16,No
+653,Male,44.0,Engineering Crew,S,England,,No
+654,Female,49.0,2nd,S,England,13.1,Yes
+655,Male,24.0,3rd,Q,Ireland,7.15,Yes
+656,Male,58.0,1st,C,United States,29.14,No
+657,Male,41.0,1st,S,United States,51.17,No
+658,Female,40.0,1st,S,United States,51.17,Yes
+659,Male,25.0,3rd,C,Lebanon,14.09,No
+660,Female,20.0,3rd,C,Lebanon,14.09,No
+661,Male,25.0,3rd,Q,Ireland,7.15,No
+662,Male,22.0,3rd,Q,Ireland,7.15,No
+663,Male,22.0,3rd,Q,Ireland,7.14,No
+664,Male,42.0,1st,S,United States,52.11,Yes
+665,Female,45.0,1st,S,United States,52.11,Yes
+666,Female,4.0,3rd,S,Switzerland,22.0,Yes
+667,Female,26.0,3rd,S,Switzerland,22.0,Yes
+668,Female,23.0,3rd,S,Switzerland,8.13,No
+669,Male,29.0,3rd,S,Switzerland,22.0,Yes
+670,Male,26.0,3rd,S,Switzerland,8.13,No
+671,Male,52.0,2nd,Q,United States,12.07,No
+672,Male,41.0,1st,S,United States,26.11,No
+673,Female,1.0,3rd,S,Sweden,12.03,No
+674,Male,18.0,3rd,S,Sweden,7.17,No
+675,Female,36.0,3rd,S,Sweden,12.03,No
+676,Male,41.0,2nd,B,Northern Ireland,,No
+677,Male,0.0,3rd,C,Bulgaria,7.17,No
+678,Male,25.0,3rd,C,Turkey,7.04,Yes
+679,Female,29.0,1st,S,,211.06,Yes
+680,Male,23.0,2nd,S,England,,No
+681,Male,26.0,3rd,S,Scotland,7.11,No
+682,Male,31.0,2nd,S,Sweden,10.1,No
+683,Male,35.0,3rd,C,Lebanon,7.04,No
+684,Male,35.0,2nd,S,United States,26.0,No
+685,Female,34.0,2nd,S,United States,26.0,No
+686,Female,37.0,3rd,S,Finland,9.11,No
+687,Male,31.0,2nd,Q,Ireland,10.14,No
+688,Male,38.0,3rd,S,China/Hong Kong,56.09,Yes
+689,Male,23.0,3rd,S,,56.09,No
+690,Female,22.0,3rd,S,Sweden,7.05,Yes
+691,Male,17.0,3rd,Q,Ireland,7.15,No
+692,Male,32.0,3rd,S,,56.09,Yes
+693,Female,1.0,2nd,C,France,41.11,Yes
+694,Female,3.0,2nd,C,France,41.11,Yes
+695,Male,25.0,2nd,C,France,41.11,No
+696,Female,22.0,2nd,C,France,41.11,Yes
+697,Male,29.0,3rd,S,United States,9.09,No
+698,Male,29.0,3rd,S,Sweden,7.15,No
+699,Male,22.0,3rd,S,Sweden,7.15,No
+700,Female,49.0,1st,S,United States,25.18,Yes
+701,Male,5.0,3rd,S,,25.09,No
+702,Female,3.0,3rd,S,,25.09,No
+703,Female,8.0,3rd,S,,25.09,No
+704,Female,12.0,3rd,S,,25.09,No
+705,Female,40.0,3rd,S,,25.09,No
+706,Female,17.0,2nd,C,Switzerland,12.0,Yes
+707,Male,32.0,3rd,S,Finland,7.18,No
+708,Female,31.0,2nd,S,Scotland,33.0,Yes
+709,Female,39.0,2nd,S,England,10.1,Yes
+710,Female,18.0,3rd,Q,Ireland,15.1,No
+711,Male,20.0,3rd,Q,Ireland,15.1,No
+712,Female,27.0,1st,C,France,106.08,Yes
+713,Male,41.0,3rd,S,England,24.03,No
+714,Male,35.0,1st,C,,512.06,Yes
+715,Male,37.0,2nd,S,Canada,12.17,No
+716,Male,30.0,1st,C,United States,27.14,No
+717,Male,25.0,2nd,S,England,10.1,No
+718,Male,24.0,3rd,S,Belgium,9.1,No
+719,Female,25.0,3rd,S,Sweden,7.15,No
+720,Female,45.0,3rd,S,England,7.15,No
+721,Male,42.0,1st,S,Sweden,26.11,No
+722,Male,36.0,3rd,S,Sweden,15.11,No
+723,Female,30.0,3rd,S,Sweden,15.11,No
+724,Male,20.0,3rd,S,Finland,7.18,Yes
+725,Female,55.0,1st,C,Sweden,27.14,Yes
+726,Male,21.0,3rd,Q,Ireland,7.17,No
+727,Female,16.0,1st,C,France,39.08,Yes
+728,Female,50.0,1st,C,United States,39.08,Yes
+729,Male,61.0,2nd,Q,Ireland,12.07,No
+730,Male,28.0,3rd,S,,56.09,No
+731,Male,27.0,3rd,S,Austria,9.1,No
+732,Male,25.0,3rd,S,Latvia,7.05,No
+733,Female,34.0,3rd,S,England,16.02,No
+734,Male,31.0,3rd,S,England,16.02,No
+735,Male,19.0,3rd,S,England,7.17,No
+736,Female,21.0,1st,C,United States,77.19,Yes
+737,Male,29.0,1st,S,United States,30.0,No
+738,Male,30.0,1st,S,United States,45.1,No
+739,Male,50.0,2nd,S,England,26.0,No
+740,Female,43.0,2nd,S,England,26.0,Yes
+741,Male,20.0,3rd,S,England,7.05,No
+742,Male,29.0,3rd,S,Croatia,8.13,Yes
+743,Male,50.0,3rd,S,Sweden,7.01,No
+744,Female,23.0,3rd,S,United States,7.17,Yes
+745,Male,32.0,3rd,S,Sweden,7.11,Yes
+746,Female,59.0,1st,C,France,146.1,Yes
+747,Male,30.0,3rd,C,Greece,6.08,No
+748,Male,44.0,3rd,S,,7.17,No
+749,Male,20.0,3rd,S,Scotland,7.11,No
+750,Female,57.0,2nd,S,England,10.1,No
+751,Female,21.0,3rd,Q,Ireland,7.15,Yes
+752,Female,16.0,1st,S,United States,211.06,Yes
+753,Male,24.0,3rd,S,Norway,7.02,Yes
+754,Male,22.0,3rd,S,Finland,7.02,No
+755,Male,30.0,1st,S,United States,26.0,No
+756,Female,20.0,3rd,Q,Ireland,7.17,No
+757,Female,20.0,1st,S,England,86.1,Yes
+758,Male,34.0,3rd,S,England,8.01,No
+759,Male,29.0,3rd,S,Finland,7.18,No
+760,Male,25.0,2nd,C,France,15.0,No
+761,Male,1.0,2nd,C,France,37.0,Yes
+762,Male,45.0,2nd,C,France,37.0,No
+763,Female,24.0,2nd,C,France,37.0,Yes
+764,Male,18.0,3rd,C,Lebanon,7.04,Yes
+765,Female,32.0,3rd,Q,Ireland,7.15,No
+766,Male,30.0,2nd,C,United States,15.11,No
+767,Female,28.0,3rd,Q,Ireland,7.14,Yes
+768,Male,25.0,3rd,C,Turkey,7.04,No
+769,Male,29.0,1st,C,France,29.14,Yes
+770,Male,23.0,3rd,S,Yugoslavia,7.17,No
+771,Male,35.0,3rd,S,Bulgaria,7.17,No
+772,Male,33.0,3rd,C,Slovenia,7.17,No
+773,Male,18.0,1st,S,United States,53.02,No
+774,Female,18.0,1st,S,Scotland,53.02,Yes
+775,Male,30.0,3rd,C,Bulgaria,7.17,No
+776,Male,23.0,2nd,S,England,13.0,No
+777,Male,36.0,2nd,S,England,16.0,No
+778,Female,24.0,1st,C,Belgium,49.1,Yes
+779,Male,46.0,1st,S,Canada,75.04,No
+780,Female,25.0,3rd,Q,Ireland,7.15,Yes
+781,Male,55.0,1st,S,United States,51.17,No
+782,Male,19.0,3rd,Q,United States,7.15,Yes
+783,Female,29.0,3rd,Q,Ireland,23.05,Yes
+784,Female,26.0,3rd,Q,Ireland,23.05,Yes
+785,Male,24.0,3rd,Q,Ireland,23.05,Yes
+786,Male,32.0,2nd,S,Australia,13.1,No
+787,Male,32.0,2nd,S,Canada,13.0,No
+788,Female,31.0,3rd,Q,Ireland,7.15,Yes
+789,Male,20.0,3rd,Q,Ireland,15.1,No
+790,Male,35.0,1st,S,Ireland,26.05,Yes
+791,Female,22.0,3rd,Q,Ireland,7.17,Yes
+792,Female,17.0,3rd,Q,United States,8.0,Yes
+793,Female,42.0,3rd,Q,Ireland,7.15,No
+794,Male,46.0,2nd,S,Channel Islands,26.0,No
+795,Male,19.0,3rd,Q,Ireland,7.15,No
+796,Male,27.0,3rd,S,England,16.02,No
+797,Female,19.0,3rd,S,England,16.02,No
+798,Female,32.0,3rd,Q,Ireland,7.15,No
+799,Female,62.0,3rd,S,England,8.01,No
+800,Male,22.0,3rd,Q,Ireland,7.15,No
+801,Female,32.0,3rd,S,England,8.01,No
+802,Female,13.0,2nd,S,England,19.1,Yes
+803,Female,42.0,2nd,S,England,19.1,Yes
+804,Male,19.0,2nd,S,England,10.1,Yes
+805,Male,48.0,3rd,S,Italy,8.01,No
+806,Male,28.0,3rd,Q,Ireland,7.15,No
+807,Male,31.0,2nd,S,England,13.0,No
+808,Male,28.0,1st,C,United States,82.03,No
+809,Female,25.0,1st,C,United States,82.03,Yes
+810,Male,21.0,3rd,S,Norway,7.15,Yes
+811,Male,28.0,3rd,S,Bulgaria,7.17,No
+812,Male,23.0,3rd,S,England,8.01,No
+813,Male,65.0,1st,C,United States,26.11,No
+814,Male,48.0,2nd,S,Denmark,13.0,No
+815,Male,44.0,1st,Q,United States,90.0,No
+816,Female,33.0,1st,Q,United States,90.0,Yes
+817,Female,37.0,1st,Q,United States,90.0,Yes
+818,Male,24.0,3rd,S,,7.17,No
+819,Male,21.0,3rd,S,Bulgaria,7.17,No
+820,Male,72.0,2nd,S,England,10.1,No
+821,Male,23.0,3rd,S,,7.17,No
+822,Female,23.0,3rd,Q,Ireland,7.17,Yes
+823,Male,30.0,1st,C,United States,57.15,Yes
+824,Male,27.0,3rd,S,Norway,7.13,No
+825,Male,55.0,1st,S,Canada,30.1,No
+826,Male,27.0,2nd,S,England,13.0,No
+827,Male,47.0,1st,S,United States,42.08,No
+828,Male,19.0,3rd,S,England,8.01,No
+829,Male,7.0,3rd,S,,12.09,Yes
+830,Female,29.0,3rd,S,,12.09,Yes
+831,Female,28.0,3rd,Q,Ireland,24.03,Yes
+832,Male,28.0,3rd,Q,Ireland,24.03,No
+833,Male,54.0,2nd,S,United States,14.0,No
+834,Male,38.0,2nd,S,England,26.0,No
+835,Male,34.0,3rd,S,England,8.01,No
+836,Male,30.0,3rd,Q,Ireland,7.15,No
+837,Male,29.0,3rd,S,Norway,7.15,Yes
+838,Female,35.0,3rd,C,Lebanon,7.04,Yes
+839,Male,28.0,3rd,S,England,8.01,No
+840,Male,4.0,3rd,C,Lebanon,15.04,Yes
+841,Male,7.0,3rd,C,Lebanon,15.04,Yes
+842,Female,25.0,3rd,C,Lebanon,15.04,Yes
+843,Male,17.0,2nd,S,England,10.1,No
+844,Female,21.0,3rd,Q,Ireland,7.14,Yes
+845,Female,25.0,3rd,Q,Ireland,7.15,Yes
+846,Male,22.0,3rd,S,England,8.01,No
+847,Female,18.0,3rd,Q,Ireland,15.1,Yes
+848,Female,25.0,3rd,Q,Ireland,15.1,Yes
+849,Female,31.0,3rd,Q,Ireland,15.1,Yes
+850,Female,22.0,3rd,C,Lebanon,7.04,Yes
+851,Male,18.0,3rd,S,Sweden,7.15,No
+852,Male,63.0,2nd,Q,Ireland,9.13,No
+853,Male,22.0,3rd,S,Bulgaria,7.17,No
+854,Female,15.0,3rd,C,Lebanon,7.04,Yes
+855,Male,17.0,3rd,C,Lebanon,7.04,No
+856,Female,1.0,3rd,C,Lebanon,15.14,Yes
+857,Male,21.0,3rd,C,Lebanon,15.14,Yes
+858,Female,19.0,3rd,C,Lebanon,15.14,Yes
+859,Male,36.0,3rd,S,England,8.01,No
+860,Male,32.0,3rd,S,,7.17,No
+861,Male,20.0,3rd,C,Lebanon,7.04,No
+862,Male,28.0,2nd,C,United States,30.01,No
+863,Female,14.0,2nd,C,Lebanon,30.01,Yes
+864,Male,20.0,3rd,C,Lebanon,7.04,No
+865,Male,36.0,1st,C,United States,29.14,No
+866,Female,21.0,3rd,Q,Ireland,7.15,No
+867,Male,2.0,2nd,S,France,26.0,Yes
+868,Male,3.0,2nd,S,France,26.0,Yes
+869,Male,32.0,2nd,S,Slovakia,26.0,No
+870,Male,22.0,3rd,S,,7.17,No
+871,Male,26.0,2nd,S,England,13.0,No
+872,Female,31.0,1st,C,United States,113.05,Yes
+873,Female,23.0,1st,C,United States,113.05,Yes
+874,Male,58.0,1st,C,United States,113.05,No
+875,Female,19.0,1st,S,United States,26.05,Yes
+876,Male,19.0,2nd,S,England,36.15,No
+877,Male,60.0,1st,S,England,26.0,No
+878,Female,29.0,3rd,S,Finland,7.18,No
+879,Male,28.0,3rd,S,Sweden,8.01,No
+880,Female,18.0,3rd,S,Sweden,7.15,Yes
+881,Female,26.0,3rd,S,Sweden,7.17,Yes
+882,Male,21.0,3rd,S,Sweden,7.17,No
+883,Male,11.0,3rd,C,Lebanon,11.04,Yes
+884,Female,14.0,3rd,C,Lebanon,11.04,Yes
+885,Male,41.0,3rd,S,Finland,7.02,No
+886,Male,39.0,3rd,S,United States,7.18,Yes
+887,Male,20.0,3rd,C,Lebanon,7.04,No
+888,Male,27.0,2nd,S,Scotland,13.1,No
+889,Male,21.0,3rd,S,England,7.16,No
+890,Male,20.0,1st,C,Germany,13.17,Yes
+891,Female,29.0,2nd,S,United States,10.1,Yes
+892,Female,22.0,3rd,S,Sweden,7.15,Yes
+893,Male,60.0,3rd,S,Norway,6.04,No
+894,Male,21.0,3rd,Q,Ireland,7.16,No
+895,Female,26.0,3rd,Q,Ireland,15.1,Yes
+896,Male,27.0,3rd,Q,Ireland,15.1,No
+897,Male,18.0,3rd,Q,Ireland,7.14,No
+898,Male,17.0,3rd,Q,Ireland,7.15,No
+899,Male,23.0,3rd,Q,Ireland,7.15,No
+900,Male,23.0,3rd,S,Sweden,9.04,No
+901,Female,24.0,3rd,Q,Ireland,7.17,Yes
+902,Female,22.0,3rd,S,Sweden,7.15,Yes
+903,Male,21.0,3rd,Q,Ireland,7.15,Yes
+904,Female,16.0,3rd,Q,Ireland,7.16,Yes
+905,Female,39.0,1st,C,Spain,108.18,Yes
+906,Male,9.0,3rd,S,Norway,3.03,Yes
+907,Male,28.0,3rd,S,Norway,22.1,No
+908,Male,42.0,3rd,S,United States,8.08,No
+909,Male,27.0,3rd,S,Norway,7.06,No
+910,Female,31.0,3rd,S,Sweden,7.17,No
+911,Male,28.0,3rd,S,Sweden,7.17,No
+912,Male,32.0,3rd,S,Sweden,7.15,Yes
+913,Male,20.0,3rd,S,Norway,9.04,No
+914,Male,29.0,1st,C,France,25.14,Yes
+915,Female,23.0,3rd,S,Croatia,8.13,No
+916,Female,20.0,3rd,S,Croatia,8.13,No
+917,Male,20.0,3rd,S,Croatia,8.13,No
+918,Male,16.0,3rd,S,Sweden,9.04,No
+919,Female,22.0,1st,S,United States,61.19,Yes
+920,Male,64.0,1st,S,United States,61.19,No
+921,Female,21.0,3rd,Q,Ireland,7.12,No
+922,Male,38.0,2nd,S,United States,13.0,No
+923,Male,36.0,1st,C,Cuba,27.14,No
+924,Male,22.0,2nd,S,England,10.1,Yes
+925,Male,27.0,2nd,C,Spain,13.17,Yes
+926,Male,23.0,2nd,S,Canada,10.1,No
+927,Male,29.0,2nd,C,Spain,13.17,Yes
+928,Male,2.0,3rd,S,Sweden,21.01,No
+929,Male,6.0,3rd,S,Sweden,21.01,No
+930,Female,3.0,3rd,S,Sweden,21.01,No
+931,Female,8.0,3rd,S,Sweden,21.01,No
+932,Female,29.0,3rd,S,Sweden,21.01,No
+933,Male,1.0,3rd,S,Finland,39.13,No
+934,Male,15.0,3rd,S,United States,39.13,No
+935,Male,7.0,3rd,S,Finland,39.13,No
+936,Male,2.0,3rd,S,Finland,39.13,No
+937,Male,16.0,3rd,S,Finland,39.13,No
+938,Female,41.0,3rd,S,Finland,39.13,No
+939,Male,17.0,2nd,S,Channel Islands,10.1,No
+940,Male,21.0,2nd,B,Northern Ireland,,No
+941,Female,59.0,2nd,S,United States,26.0,Yes
+942,Male,30.0,1st,B,England,,No
+943,Male,40.0,1st,S,England,28.1,No
+944,Male,21.0,3rd,S,Slovenia,8.13,No
+945,Male,20.0,3rd,S,England,14.1,No
+946,Male,32.0,3rd,S,Croatia,7.17,No
+947,Male,23.0,1st,S,Canada,93.1,No
+948,Male,0.6,3rd,S,England,13.15,No
+949,Female,4.0,3rd,S,England,13.15,No
+950,Female,26.0,3rd,S,England,13.15,No
+951,Male,32.0,3rd,S,England,7.0,No
+952,Female,22.0,1st,S,England,66.12,Yes
+953,Male,29.0,1st,S,England,66.12,No
+954,Male,28.0,3rd,S,Norway,7.15,No
+955,Male,24.0,3rd,S,England,8.01,No
+956,Male,21.0,3rd,S,Finland,7.18,No
+957,Male,25.0,3rd,S,Finland,7.18,No
+958,Female,22.0,1st,C,Spain,108.18,Yes
+959,Male,24.0,1st,C,Spain,108.18,No
+960,Male,19.0,2nd,S,England,10.1,No
+961,Male,24.0,3rd,S,England,7.05,No
+962,Male,39.0,2nd,C,France,15.01,No
+963,Female,33.0,1st,S,Canada,93.1,Yes
+964,Male,25.0,3rd,S,Sweden,7.15,Yes
+965,Male,41.0,2nd,S,Germany,13.0,No
+966,Female,28.0,3rd,S,Croatia,7.17,No
+967,Male,4.0,3rd,C,Lebanon,22.07,Yes
+968,Female,2.0,3rd,C,Lebanon,22.07,Yes
+969,Male,24.0,3rd,S,England,8.01,No
+970,Female,28.0,3rd,Q,Ireland,8.02,No
+971,Male,19.0,3rd,S,Bulgaria,7.17,No
+972,Male,29.0,3rd,S,Bulgaria,7.17,No
+973,Female,18.0,3rd,S,Sweden,7.15,No
+974,Male,25.0,3rd,S,Sweden,7.15,No
+975,Male,52.0,1st,S,Canada,30.1,Yes
+976,Female,21.0,2nd,S,England,21.0,Yes
+977,Female,19.0,2nd,S,England,26.0,Yes
+978,Male,43.0,2nd,S,England,21.0,No
+979,Male,33.0,3rd,S,Poland,8.01,Yes
+980,Female,32.0,2nd,S,Poland,13.0,Yes
+981,Male,27.0,3rd,S,,7.17,No
+982,Male,17.0,3rd,S,Croatia,8.13,No
+983,Male,24.0,3rd,S,Croatia,8.13,No
+984,Male,24.0,2nd,S,England,13.0,No
+985,Male,30.0,2nd,C,United States,12.14,Yes
+986,Male,46.0,1st,S,United States,52.0,No
+987,Female,56.0,1st,C,United States,83.03,Yes
+988,Male,27.0,2nd,C,United States,15.0,No
+989,Male,16.0,3rd,C,,8.14,No
+990,Female,2.0,2nd,S,,26.0,Yes
+991,Female,8.0,2nd,S,,26.0,Yes
+992,Female,33.0,2nd,S,,26.0,Yes
+993,Male,27.0,3rd,S,,7.17,No
+994,Male,21.0,3rd,C,Lebanon,7.04,No
+995,Female,63.0,3rd,S,Norway,8.02,No
+996,Male,30.0,3rd,C,Lebanon,7.04,No
+997,Male,18.0,3rd,S,Wales,7.05,No
+998,Male,36.0,2nd,S,England,10.1,No
+999,Male,38.0,3rd,S,Bosnia,7.17,No
+1000,Male,33.0,2nd,S,Channel Islands,21.0,No
+1001,Female,30.0,2nd,S,Channel Islands,21.0,Yes
+1002,Male,37.0,1st,C,Netherlands,,No
+1003,Female,29.0,2nd,S,Spain,13.0,Yes
+1004,Male,21.0,3rd,S,England,8.01,No
+1005,Male,33.0,1st,C,United States,39.12,Yes
+1006,Male,10.0,3rd,Q,Ireland,29.02,No
+1007,Male,4.0,3rd,Q,Ireland,29.02,No
+1008,Male,7.0,3rd,Q,Ireland,29.02,No
+1009,Male,2.0,3rd,Q,Ireland,29.02,No
+1010,Male,8.0,3rd,Q,Ireland,29.02,No
+1011,Female,39.0,3rd,Q,Ireland,29.02,No
+1012,Male,23.0,2nd,C,,15.0,No
+1013,Male,0.8,2nd,S,England,18.15,Yes
+1014,Male,3.0,2nd,S,England,18.15,Yes
+1015,Female,24.0,2nd,S,England,18.15,Yes
+1016,Female,58.0,2nd,S,England,10.1,Yes
+1017,Male,22.0,1st,C,,135.12,No
+1018,Female,22.0,3rd,S,Finland,39.13,No
+1019,Male,35.0,3rd,S,Finland,7.02,No
+1020,Female,22.0,3rd,Q,Ireland,7.14,Yes
+1021,Male,69.0,3rd,S,England,14.1,No
+1022,Female,64.0,3rd,S,England,14.1,No
+1023,Female,43.0,1st,S,United States,211.06,Yes
+1024,Male,50.0,3rd,S,England,14.1,No
+1025,Female,48.0,3rd,S,England,14.1,No
+1026,Male,45.0,1st,C,England,247.1,No
+1027,Male,31.0,1st,S,United States,50.09,No
+1028,Male,18.0,2nd,S,England,10.1,No
+1029,Male,30.0,3rd,S,Wales,8.01,No
+1030,Male,45.0,1st,S,United States,26.11,Yes
+1031,Male,49.0,3rd,S,Norway,7.15,No
+1032,Male,39.0,1st,S,United States,50.0,No
+1033,Female,2.0,3rd,S,Finland,20.04,No
+1034,Female,41.0,3rd,S,Finland,20.04,No
+1035,Male,18.0,3rd,S,Finland,20.04,No
+1036,Female,33.0,1st,C,France,27.14,Yes
+1037,Male,46.0,1st,C,United States,79.0,No
+1038,Male,36.0,1st,S,Canada,40.02,No
+1039,Female,33.0,1st,S,England,86.1,Yes
+1040,Female,26.0,3rd,S,Austria,8.01,Yes
+1041,Male,46.0,1st,C,United States,59.08,No
+1042,Female,54.0,1st,C,United States,59.08,Yes
+1043,Male,55.0,3rd,S,England,8.01,No
+1044,Male,59.0,1st,S,Peru,26.11,No
+1045,Female,22.0,2nd,S,Channel Islands,10.1,Yes
+1046,Male,17.0,3rd,S,England,8.01,No
+1047,Male,24.0,3rd,Q,Ireland,7.15,Yes
+1048,Male,30.0,3rd,Q,Ireland,24.03,No
+1049,Male,13.0,1st,C,United States,262.07,Yes
+1050,Female,18.0,1st,C,United States,262.07,Yes
+1051,Female,21.0,1st,C,United States,262.07,Yes
+1052,Male,61.0,1st,C,United States,262.07,No
+1053,Female,48.0,1st,C,United States,262.07,Yes
+1054,Male,30.0,3rd,C,Lebanon,7.04,No
+1055,Male,27.0,3rd,C,Lebanon,7.04,No
+1056,Male,47.0,1st,S,England,30.1,Yes
+1057,Male,19.0,3rd,Q,Ireland,7.14,No
+1058,Male,17.0,3rd,S,England,7.11,No
+1059,Male,43.0,3rd,S,Norway,7.05,No
+1060,Male,13.0,3rd,S,England,69.11,No
+1061,Male,5.0,3rd,S,England,69.11,No
+1062,Female,8.0,3rd,S,England,69.11,No
+1063,Female,14.0,3rd,S,England,69.11,No
+1064,Female,10.0,3rd,S,England,69.11,No
+1065,Female,21.0,3rd,S,England,69.11,No
+1066,Male,18.0,3rd,S,England,69.11,No
+1067,Male,17.0,3rd,S,England,69.11,No
+1068,Male,20.0,3rd,S,England,69.11,No
+1069,Male,45.0,3rd,S,England,69.11,No
+1070,Female,45.0,3rd,S,England,69.11,No
+1071,Female,24.0,1st,C,,69.06,Yes
+1072,Male,24.0,3rd,S,Sweden,9.06,No
+1073,Female,21.0,3rd,S,Norway,7.13,Yes
+1074,Male,43.0,1st,S,United States,26.0,Yes
+1075,Male,29.0,3rd,S,United States,7.18,No
+1076,Male,17.0,3rd,C,Lebanon,21.13,No
+1077,Male,40.0,3rd,C,Lebanon,21.13,No
+1078,Male,16.0,3rd,C,Lebanon,21.13,No
+1079,Female,1.0,3rd,S,Sweden,16.14,Yes
+1080,Female,4.0,3rd,S,Sweden,16.14,Yes
+1081,Female,24.0,3rd,S,Sweden,16.14,Yes
+1082,Male,21.0,3rd,S,Belgium,9.1,Yes
+1083,Male,19.0,3rd,S,England,8.01,No
+1084,Male,24.0,3rd,S,England,8.01,No
+1085,Male,22.0,3rd,Q,Ireland,7.14,No
+1086,Female,35.0,1st,C,Germany,57.15,Yes
+1087,Male,29.0,3rd,S,Belgium,9.1,Yes
+1088,Male,22.0,2nd,S,England,13.0,No
+1089,Male,42.0,3rd,S,,7.17,No
+1090,Male,28.0,2nd,S,England,13.0,No
+1091,Male,10.0,3rd,C,Lebanon,4.0,No
+1092,Female,30.0,1st,S,,31.0,Yes
+1093,Male,34.0,1st,S,United States,26.11,Yes
+1094,Male,35.0,3rd,S,Ireland,,No
+1095,Male,29.0,2nd,S,England,26.0,No
+1096,Male,27.0,3rd,Q,Ireland,7.15,No
+1097,Male,19.0,3rd,C,,7.04,No
+1098,Male,55.0,3rd,S,England,15.02,No
+1099,Female,25.0,2nd,S,United States,26.0,Yes
+1100,Male,26.0,3rd,C,Lebanon,7.04,No
+1101,Female,20.0,3rd,Q,Ireland,7.16,Yes
+1102,Male,22.0,3rd,S,England,8.01,No
+1103,Female,40.0,1st,S,United States,153.09,Yes
+1104,Female,17.0,2nd,S,Finland,13.0,Yes
+1105,Male,35.0,1st,S,United States,26.05,Yes
+1106,Female,39.0,1st,C,United States,55.18,Yes
+1107,Male,51.0,1st,C,United States,55.18,No
+1108,Male,40.0,3rd,S,England,8.01,No
+1109,Male,56.0,1st,S,Switzerland,35.1,Yes
+1110,Female,20.0,2nd,S,England,36.15,Yes
+1111,Female,30.0,2nd,S,Finland,13.0,Yes
+1112,Male,22.0,3rd,C,Turkey,7.04,No
+1113,Male,20.0,3rd,S,England,8.01,No
+1114,Male,40.0,3rd,S,Bosnia,7.17,No
+1115,Male,21.0,3rd,S,United States,7.18,No
+1116,Female,18.0,3rd,S,Finland,6.09,Yes
+1117,Male,59.0,2nd,S,Sweden,13.1,No
+1118,Male,5.0,3rd,S,United States,27.18,No
+1119,Male,11.0,3rd,S,United States,27.18,No
+1120,Female,9.0,3rd,S,United States,27.18,No
+1121,Female,2.0,3rd,S,United States,27.18,No
+1122,Female,43.0,3rd,S,Sweden,27.18,No
+1123,Male,40.0,3rd,S,Sweden,27.18,No
+1124,Male,42.0,3rd,S,,7.17,No
+1125,Female,30.0,2nd,Q,Canada,12.07,Yes
+1126,Male,35.0,2nd,S,England,10.1,No
+1127,Male,20.0,3rd,S,England,8.01,No
+1128,Male,28.0,1st,S,United States,35.1,Yes
+1129,Male,56.0,1st,S,England,26.11,No
+1130,Male,37.0,3rd,S,Croatia,8.13,No
+1131,Female,49.0,2nd,S,England,13.0,Yes
+1132,Male,56.0,1st,C,France,30.13,No
+1133,Male,24.0,1st,C,United States,60.0,No
+1134,Male,57.0,1st,S,England,26.0,No
+1135,Female,18.0,1st,C,United States,60.0,Yes
+1136,Female,18.0,3rd,Q,Ireland,7.14,Yes
+1137,Male,27.0,3rd,Q,Ireland,7.15,No
+1138,Male,24.0,1st,S,United States,82.05,Yes
+1139,Female,23.0,1st,S,United States,82.05,Yes
+1140,Male,25.0,2nd,S,England,13.0,No
+1141,Male,19.0,3rd,S,Norway,7.13,No
+1142,Male,31.0,3rd,S,England,8.01,No
+1143,Male,23.0,3rd,S,England,8.01,No
+1144,Male,6.0,1st,C,United States,134.1,Yes
+1145,Male,45.0,1st,C,United States,134.1,Yes
+1146,Female,39.0,1st,C,United States,134.1,Yes
+1147,Female,48.0,1st,C,United States,146.1,Yes
+1148,Male,57.0,1st,C,United States,146.1,No
+1149,Male,31.0,3rd,S,England,8.01,No
+1150,Male,32.0,1st,S,Switzerland,30.1,Yes
+1151,Male,23.0,3rd,S,Bulgaria,7.17,No
+1152,Male,33.0,3rd,C,Croatia,8.13,No
+1153,Female,24.0,3rd,S,England,7.11,Yes
+1154,Male,22.0,3rd,S,England,8.01,No
+1155,Male,42.0,2nd,C,United States,15.0,No
+1156,Male,62.0,1st,S,England,26.11,No
+1157,Male,54.0,1st,C,United States,55.08,Yes
+1158,Female,43.0,1st,C,Ireland,55.08,Yes
+1159,Female,52.0,1st,C,United States,78.05,Yes
+1160,Male,64.0,1st,C,United States,27.14,No
+1161,Male,24.0,2nd,S,England,10.1,No
+1162,Female,61.0,1st,S,United States,80.0,Yes
+1163,Male,59.0,3rd,S,England,,No
+1164,Male,19.0,3rd,S,Bulgaria,7.17,No
+1165,Female,22.0,3rd,S,Finland,9.16,No
+1166,Male,30.0,3rd,S,Finland,7.18,Yes
+1167,Male,67.0,1st,S,United States,221.15,No
+1168,Female,63.0,1st,S,Germany,221.15,No
+1169,Male,27.0,3rd,S,Croatia,8.13,No
+1170,Female,2.0,3rd,S,United States,10.09,No
+1171,Female,29.0,3rd,S,Sweden,10.09,No
+1172,Male,20.0,3rd,S,England,8.01,Yes
+1173,Male,44.0,3rd,S,Finland,7.18,Yes
+1174,Male,25.0,3rd,S,England,7.01,No
+1175,Male,61.0,1st,S,England,32.06,No
+1176,Male,74.0,3rd,S,Sweden,7.15,No
+1177,Male,14.0,3rd,S,Sweden,9.04,Yes
+1178,Male,24.0,3rd,S,Sweden,7.15,No
+1179,Male,19.0,2nd,S,England,13.0,No
+1180,Male,14.0,2nd,S,England,65.0,No
+1181,Female,46.0,1st,S,United States,25.18,Yes
+1182,Male,0.4,3rd,C,Lebanon,8.1,Yes
+1183,Male,30.0,3rd,C,Lebanon,6.08,No
+1184,Female,16.0,3rd,C,Lebanon,8.1,Yes
+1185,Female,18.0,1st,S,United States,79.13,Yes
+1186,Male,52.0,1st,S,United States,79.13,No
+1187,Female,39.0,1st,S,United States,79.13,Yes
+1188,Male,48.0,1st,S,United States,52.0,Yes
+1189,Male,40.0,2nd,S,England,,No
+1190,Female,49.0,1st,S,United States,52.0,Yes
+1191,Male,25.0,3rd,S,Sweden,7.15,Yes
+1192,Male,49.0,1st,C,United States,110.17,No
+1193,Male,17.0,1st,C,United States,110.17,Yes
+1194,Female,39.0,1st,C,United States,110.17,Yes
+1195,Male,34.0,3rd,S,England,8.01,No
+1196,Male,34.0,3rd,C,,6.08,No
+1197,Male,16.0,3rd,C,,7.04,No
+1198,Male,37.0,3rd,S,Scotland,8.01,No
+1199,Female,38.0,1st,C,United States,80.0,Yes
+1200,Male,37.0,3rd,S,England,16.02,No
+1201,Female,33.0,3rd,S,England,16.02,Yes
+1202,Male,32.0,3rd,S,Finland,7.18,No
+1203,Male,20.0,3rd,Q,Ireland,7.15,No
+1204,Male,23.0,3rd,S,Bulgaria,7.17,No
+1205,Male,22.0,3rd,S,England,8.01,No
+1206,Female,48.0,2nd,S,Ireland,10.1,Yes
+1207,Male,41.0,3rd,S,England,8.01,No
+1208,Male,20.0,3rd,C,Lebanon,7.04,No
+1209,Male,26.0,3rd,S,Sweden,,Yes
+1210,Male,25.0,3rd,S,Bulgaria,7.17,No
+1211,Male,23.0,2nd,S,England,13.0,No
+1212,Female,27.0,2nd,S,Scotland,12.13,Yes
+1213,Female,27.0,2nd,S,England,10.1,Yes
+1214,Male,31.0,1st,C,United States,28.1,Yes
+1215,Male,8.0,3rd,C,Lebanon,15.04,Yes
+1216,Female,9.0,3rd,C,Lebanon,15.04,Yes
+1217,Female,27.0,3rd,C,Lebanon,15.04,Yes
+1218,Male,36.0,3rd,S,Croatia,7.17,No
+1219,Female,18.0,3rd,S,Finland,9.16,Yes
+1220,Female,63.0,3rd,S,Finland,9.11,Yes
+1221,Female,26.0,2nd,S,England,21.0,No
+1222,Male,29.0,2nd,S,England,21.0,No
+1223,Male,39.0,1st,C,Mexico,27.14,No
+1224,Male,10.0,3rd,S,England,14.1,No
+1225,Male,9.0,3rd,S,England,14.1,No
+1226,Male,35.0,3rd,S,England,14.1,No
+1227,Male,28.0,3rd,S,Belgium,9.1,No
+1228,Male,46.0,3rd,S,Belgium,9.0,No
+1229,Male,61.0,1st,S,United States,33.1,No
+1230,Female,18.0,3rd,S,Belgium,18.0,No
+1231,Male,31.0,3rd,S,Belgium,18.0,No
+1232,Male,15.0,3rd,S,Belgium,18.0,No
+1233,Female,31.0,3rd,S,Belgium,18.0,No
+1234,Male,35.0,3rd,S,Belgium,9.1,No
+1235,Male,28.0,3rd,S,Belgium,9.1,No
+1236,Female,10.0,3rd,S,Belgium,24.03,No
+1237,Male,36.0,3rd,S,Belgium,24.03,No
+1238,Female,30.0,3rd,S,Belgium,24.03,No
+1239,Male,23.0,3rd,S,Belgium,9.1,No
+1240,Male,22.0,3rd,C,Turkey,7.04,Yes
+1241,Male,40.0,2nd,S,United States,13.0,No
+1242,Male,20.0,3rd,S,Sweden,7.17,No
+1243,Female,14.0,3rd,S,Sweden,7.17,No
+1244,Male,21.0,3rd,S,Slovenia,7.17,No
+1245,Male,22.0,3rd,S,Belgium,9.0,No
+1246,Male,48.0,1st,S,United States,34.0,No
+1247,Female,36.0,2nd,S,England,21.0,Yes
+1248,Female,37.0,1st,C,,512.06,Yes
+1249,Male,35.0,3rd,S,England,8.01,No
+1250,Male,47.0,2nd,S,England,21.0,No
+1251,Female,32.0,2nd,S,England,21.0,Yes
+1252,Male,23.0,2nd,S,England,10.1,No
+1253,Male,31.0,3rd,S,England,7.11,No
+1254,Male,63.0,1st,C,United States,75.05,No
+1255,Female,60.0,1st,C,England,75.05,Yes
+1256,Male,19.0,2nd,B,Northern Ireland,,No
+1257,Female,12.0,2nd,S,Scotland,15.15,Yes
+1258,Female,40.0,2nd,S,Scotland,15.15,Yes
+1259,Male,23.0,3rd,C,Lebanon,7.04,No
+1260,Female,37.0,2nd,S,England,13.0,Yes
+1261,Male,66.0,3rd,S,England,8.01,No
+1262,Male,59.0,1st,S,United States,26.11,No
+1263,Male,37.0,2nd,S,Hungary,26.0,No
+1264,Female,37.0,2nd,S,England,26.0,Yes
+1265,Male,2.0,2nd,S,England,23.0,Yes
+1266,Female,4.0,2nd,S,England,23.0,Yes
+1267,Female,29.0,2nd,S,England,23.0,Yes
+1268,Male,27.0,3rd,S,Sweden,7.15,Yes
+1269,Female,0.8,2nd,S,England,27.15,Yes
+1270,Female,4.0,2nd,S,England,27.15,Yes
+1271,Male,36.0,2nd,S,England,27.15,No
+1272,Female,33.0,2nd,S,England,27.15,Yes
+1273,Male,65.0,2nd,S,England,10.1,No
+1274,Male,26.0,2nd,S,England,12.17,No
+1275,Male,31.0,2nd,S,England,13.0,Yes
+1276,Male,54.0,1st,S,United States,77.05,No
+1277,Male,21.0,1st,S,United States,77.05,No
+1278,Female,55.0,1st,C,,135.12,Yes
+1279,Male,57.0,1st,S,United States,164.17,No
+1280,Female,31.0,1st,S,United States,164.17,Yes
+1281,Female,45.0,1st,S,United States,164.17,Yes
+1282,Male,51.0,3rd,S,Sweden,7.15,No
+1283,Male,50.0,1st,S,United States,211.1,No
+1284,Male,27.0,1st,S,United States,211.1,No
+1285,Female,50.0,1st,S,United States,211.1,Yes
+1286,Male,18.0,3rd,S,Finland,6.09,No
+1287,Male,21.0,3rd,S,Finland,6.09,No
+1288,Female,47.0,3rd,S,England,7.0,Yes
+1289,Female,30.0,2nd,S,England,26.0,Yes
+1290,Female,21.0,1st,S,United States,26.11,Yes
+1291,Male,37.0,3rd,C,,8.14,No
+1292,Male,21.0,3rd,S,Wales,7.11,No
+1293,Male,51.0,1st,C,Switzerland,61.07,No
+1294,Male,23.0,2nd,S,England,13.0,Yes
+1295,Male,43.0,1st,S,United States,35.0,No
+1296,Male,28.0,3rd,S,England,8.01,No
+1297,Male,28.0,3rd,S,Wales,16.02,No
+1298,Male,21.0,1st,C,Switzerland,61.07,Yes
+1299,Female,31.0,1st,C,,134.1,Yes
+1300,Male,21.0,3rd,S,South Africa,7.05,No
+1301,Male,27.0,3rd,S,Switzerland,8.13,No
+1302,Male,54.0,3rd,S,England,7.05,No
+1303,Male,36.0,3rd,S,Belgium,9.1,No
+1304,Male,32.0,2nd,S,England,,No
+1305,Male,46.0,1st,S,England,35.1,Yes
+1306,Female,26.0,2nd,S,England,13.1,Yes
+1307,Male,62.0,1st,S,Canada,26.11,No
+1308,Male,27.0,3rd,C,Lebanon,14.09,No
+1309,Female,15.0,3rd,C,Lebanon,14.09,Yes
+1310,Female,36.0,1st,C,United States,135.12,Yes
+1311,Male,26.0,3rd,C,Lebanon,7.04,No
+1312,Male,45.0,3rd,C,Lebanon,7.04,No
+1313,Female,23.0,3rd,C,Lebanon,22.07,Yes
+1314,Female,24.0,2nd,S,France,13.0,No
+1315,Male,22.0,3rd,C,Turkey,7.04,No
+1316,Male,27.0,3rd,C,Turkey,7.04,No
+1317,Male,25.0,3rd,C,Lebanon,7.04,Yes
+1318,Male,29.0,3rd,S,Germany,7.17,No
+1319,Male,21.0,Victualling Crew,S,England,,No
+1320,Male,34.0,Engineering Crew,S,England,,No
+1321,Male,26.0,Engineering Crew,S,England,,No
+1322,Male,20.0,Victualling Crew,S,Channel Islands,,No
+1323,Male,31.0,Victualling Crew,S,England,,No
+1324,Male,37.0,Victualling Crew,S,England,,No
+1325,Male,22.0,Restaurant Staff,S,England,,No
+1326,Male,24.0,Engineering Crew,S,England,,Yes
+1327,Male,17.0,Victualling Crew,S,England,,No
+1328,Male,26.0,Victualling Crew,S,England,,No
+1329,Male,30.0,Engineering Crew,S,England,,No
+1330,Male,36.0,Victualling Crew,S,England,,No
+1331,Male,36.0,Engineering Crew,B,England,,No
+1332,Male,41.0,Victualling Crew,B,England,,No
+1333,Male,40.0,Deck Crew,S,England,,Yes
+1334,Male,48.0,Victualling Crew,S,England,,No
+1335,Male,19.0,Victualling Crew,S,England,,Yes
+1336,Male,35.0,Deck Crew,S,England,,Yes
+1337,Male,26.0,Victualling Crew,S,England,,No
+1338,Male,41.0,Victualling Crew,S,Ireland,,No
+1339,Male,26.0,Restaurant Staff,S,England,,No
+1340,Male,21.0,Engineering Crew,S,England,,Yes
+1341,Male,23.0,Victualling Crew,S,England,,No
+1342,Male,37.0,Victualling Crew,B,England,,No
+1343,Male,28.0,Victualling Crew,S,England,,Yes
+1344,Male,33.0,Victualling Crew,S,England,,No
+1345,Male,36.0,Victualling Crew,B,England,,No
+1346,Male,46.0,Engineering Crew,S,Wales,,No
+1347,Male,46.0,Deck Crew,S,England,,Yes
+1348,Male,24.0,Engineering Crew,S,England,,No
+1349,Male,19.0,Victualling Crew,S,England,,Yes
+1350,Male,24.0,Restaurant Staff,S,England,,No
+1351,Male,34.0,Engineering Crew,S,England,,No
+1352,Male,19.0,Victualling Crew,S,England,,No
+1353,Male,41.0,Victualling Crew,S,England,,No
+1354,Male,42.0,Victualling Crew,B,England,,No
+1355,Male,30.0,Engineering Crew,S,England,,No
+1356,Male,36.0,Victualling Crew,S,England,,No
+1357,Male,29.0,Engineering Crew,S,England,,No
+1358,Male,40.0,Victualling Crew,S,England,,No
+1359,Male,40.0,Engineering Crew,S,England,,No
+1360,Male,16.0,Victualling Crew,S,England,,No
+1361,Male,28.0,Engineering Crew,S,England,,Yes
+1362,Male,33.0,Engineering Crew,S,England,,No
+1363,Male,34.0,Victualling Crew,B,England,,No
+1364,Male,36.0,Victualling Crew,S,England,,No
+1365,Male,32.0,Victualling Crew,S,England,,No
+1366,Male,26.0,Victualling Crew,S,England,,No
+1367,Male,27.0,Restaurant Staff,S,England,,No
+1368,Male,53.0,Victualling Crew,S,England,,No
+1369,Male,55.0,Victualling Crew,S,Scotland,,No
+1370,Male,33.0,Restaurant Staff,S,England,,No
+1371,Male,35.0,Engineering Crew,B,Northern Ireland,,No
+1372,Male,24.0,Engineering Crew,S,England,,Yes
+1373,Male,31.0,Victualling Crew,S,England,,No
+1374,Male,35.0,Victualling Crew,S,England,,No
+1375,Male,19.0,Victualling Crew,S,England,,No
+1376,Male,51.0,Engineering Crew,B,England,,No
+1377,Male,24.0,Engineering Crew,S,England,,No
+1378,Male,30.0,Victualling Crew,S,England,,No
+1379,Male,30.0,Engineering Crew,S,England,,No
+1380,Female,33.0,Victualling Crew,S,England,,Yes
+1381,Male,47.0,Engineering Crew,S,England,,No
+1382,Male,22.0,Restaurant Staff,S,England,,No
+1383,Male,31.0,Victualling Crew,S,England,,No
+1384,Male,39.0,Engineering Crew,S,England,,No
+1385,Male,40.0,Victualling Crew,B,England,,No
+1386,Male,26.0,Restaurant Staff,S,England,,No
+1387,Male,22.0,Engineering Crew,S,England,,No
+1388,Male,31.0,Engineering Crew,S,England,,No
+1389,Male,28.0,Restaurant Staff,S,England,,No
+1390,Male,20.0,Engineering Crew,S,England,,No
+1391,Male,20.0,Engineering Crew,S,England,,No
+1392,Male,20.0,Engineering Crew,S,England,,Yes
+1393,Male,34.0,Victualling Crew,B,England,,No
+1394,Male,23.0,Engineering Crew,S,England,,No
+1395,Male,28.0,Engineering Crew,S,England,,No
+1396,Male,41.0,Engineering Crew,S,England,,No
+1397,Male,23.0,Engineering Crew,S,England,,Yes
+1398,Male,26.0,Engineering Crew,B,England,,No
+1399,Male,37.0,Engineering Crew,S,England,,No
+1400,Male,32.0,Engineering Crew,S,Northern Ireland,,No
+1401,Male,22.0,Engineering Crew,S,England,,No
+1402,Female,45.0,Victualling Crew,S,Switzerland,,Yes
+1403,Male,26.0,Restaurant Staff,S,England,,No
+1404,Male,30.0,Victualling Crew,S,England,,No
+1405,Male,43.0,Restaurant Staff,S,England,,No
+1406,Male,59.0,Victualling Crew,S,Scotland,,No
+1407,Male,27.0,Restaurant Staff,S,England,,No
+1408,Male,40.0,Victualling Crew,B,England,,No
+1409,Male,38.0,Victualling Crew,S,England,,No
+1410,Male,33.0,Victualling Crew,B,England,,No
+1411,Male,46.0,Engineering Crew,S,England,,No
+1412,Male,24.0,Victualling Crew,S,England,,No
+1413,Female,31.0,Restaurant Staff,S,England,,Yes
+1414,Male,28.0,Deck Crew,B,England,,Yes
+1415,Male,37.0,Victualling Crew,S,England,,No
+1416,Male,36.0,Victualling Crew,B,England,,No
+1417,Male,39.0,Engineering Crew,S,England,,No
+1418,Male,29.0,Deck Crew,S,England,,No
+1419,Male,43.0,Victualling Crew,S,England,,No
+1420,Male,30.0,Engineering Crew,S,England,,No
+1421,Male,52.0,Victualling Crew,B,England,,No
+1422,Male,34.0,Engineering Crew,S,England,,No
+1423,Male,43.0,Deck Crew,S,England,,Yes
+1424,Male,22.0,Victualling Crew,B,England,,Yes
+1425,Male,42.0,Deck Crew,B,England,,Yes
+1426,Male,38.0,Victualling Crew,S,,,No
+1427,Male,31.0,Victualling Crew,S,England,,No
+1428,Male,28.0,Victualling Crew,S,England,,No
+1429,Male,25.0,Engineering Crew,S,England,,No
+1430,Male,31.0,Victualling Crew,S,England,,No
+1431,Male,33.0,Victualling Crew,B,England,,No
+1432,Male,34.0,Victualling Crew,B,Wales,,Yes
+1433,Male,28.0,Engineering Crew,S,Wales,,No
+1434,Male,25.0,Engineering Crew,S,England,,No
+1435,Male,41.0,Victualling Crew,B,England,,No
+1436,Male,34.0,Victualling Crew,S,England,,No
+1437,Male,26.0,Deck Crew,S,England,,Yes
+1438,Male,22.0,Victualling Crew,S,England,,No
+1439,Male,37.0,Victualling Crew,S,England,,No
+1440,Male,21.0,Victualling Crew,B,England,,No
+1441,Male,18.0,Victualling Crew,S,England,,Yes
+1442,Male,30.0,Victualling Crew,B,England,,No
+1443,Male,31.0,Victualling Crew,B,Ireland,,Yes
+1444,Male,20.0,Victualling Crew,S,England,,Yes
+1445,Male,29.0,Victualling Crew,S,England,,No
+1446,Male,35.0,Engineering Crew,S,England,,No
+1447,Male,35.0,Engineering Crew,S,England,,No
+1448,Male,23.0,Victualling Crew,S,England,,No
+1449,Male,22.0,Victualling Crew,S,England,,No
+1450,Male,31.0,Engineering Crew,S,England,,No
+1451,Male,45.0,Victualling Crew,S,England,,No
+1452,Male,30.0,Engineering Crew,B,Northern Ireland,,No
+1453,Male,25.0,Victualling Crew,S,Australia,,No
+1454,Male,40.0,Engineering Crew,S,England,,No
+1455,Male,31.0,Victualling Crew,S,England,,No
+1456,Male,27.0,Engineering Crew,S,England,,No
+1457,Male,46.0,Engineering Crew,S,England,,No
+1458,Male,33.0,Victualling Crew,B,England,,No
+1459,Male,32.0,Restaurant Staff,S,Italy,,No
+1460,Male,44.0,Engineering Crew,S,England,,No
+1461,Male,34.0,Victualling Crew,S,England,,No
+1462,Male,37.0,Engineering Crew,S,England,,No
+1463,Female,33.0,Victualling Crew,S,England,,Yes
+1464,Male,28.0,Victualling Crew,S,England,,No
+1465,Male,22.0,Engineering Crew,S,England,,Yes
+1466,Male,39.0,Victualling Crew,B,England,,No
+1467,Male,21.0,Victualling Crew,S,England,,No
+1468,Male,25.0,Restaurant Staff,S,England,,No
+1469,Male,32.0,Victualling Crew,S,England,,Yes
+1470,Male,25.0,Victualling Crew,S,England,,No
+1471,Male,25.0,Engineering Crew,S,England,,No
+1472,Male,28.0,Victualling Crew,B,England,,No
+1473,Male,37.0,Engineering Crew,B,England,,No
+1474,Male,29.0,Victualling Crew,S,England,,No
+1475,Male,50.0,Victualling Crew,S,England,,No
+1476,Male,25.0,Engineering Crew,S,England,,No
+1477,Male,34.0,Victualling Crew,S,England,,No
+1478,Male,40.0,Engineering Crew,S,Ireland,,Yes
+1479,Male,33.0,Deck Crew,S,England,,Yes
+1480,Male,31.0,Deck Crew,S,England,,No
+1481,Male,22.0,Engineering Crew,S,England,,No
+1482,Male,29.0,Victualling Crew,S,England,,No
+1483,Male,58.0,Engineering Crew,B,Ireland,,No
+1484,Male,33.0,Victualling Crew,S,England,,Yes
+1485,Male,17.0,Victualling Crew,S,Northern Ireland,,Yes
+1486,Male,38.0,Engineering Crew,S,England,,Yes
+1487,Male,34.0,Engineering Crew,S,England,,Yes
+1488,Male,25.0,Victualling Crew,B,England,,No
+1489,Male,32.0,Victualling Crew,S,England,,No
+1490,Male,45.0,Victualling Crew,S,England,,No
+1491,Male,26.0,Engineering Crew,S,England,,No
+1492,Male,26.0,Engineering Crew,S,England,,No
+1493,Male,28.0,Engineering Crew,S,England,,No
+1494,Male,27.0,Victualling Crew,S,England,,No
+1495,Male,33.0,Engineering Crew,S,England,,No
+1496,Male,19.0,Restaurant Staff,S,England,,No
+1497,Male,36.0,Engineering Crew,S,England,,No
+1498,Male,28.0,Deck Crew,S,England,,No
+1499,Male,49.0,Engineering Crew,S,England,,No
+1500,Male,30.0,Engineering Crew,S,England,,Yes
+1501,Male,28.0,Restaurant Staff,S,France,,No
+1502,Male,30.0,Victualling Crew,S,England,,No
+1503,Male,27.0,Engineering Crew,B,England,,No
+1504,Male,23.0,Engineering Crew,S,England,,No
+1505,Male,20.0,Victualling Crew,S,England,,Yes
+1506,Male,43.0,Victualling Crew,B,England,,Yes
+1507,Male,45.0,Engineering Crew,B,England,,No
+1508,Male,21.0,Engineering Crew,S,England,,Yes
+1509,Male,33.0,Victualling Crew,S,England,,No
+1510,Male,39.0,Victualling Crew,B,England,,No
+1511,Male,45.0,Victualling Crew,S,England,,No
+1512,Male,44.0,Engineering Crew,S,England,,No
+1513,Male,17.0,Restaurant Staff,S,England,,No
+1514,Male,30.0,Victualling Crew,S,England,,Yes
+1515,Male,35.0,Victualling Crew,B,England,,No
+1516,Male,49.0,Victualling Crew,B,England,,Yes
+1517,Male,38.0,Victualling Crew,B,Scotland,,Yes
+1518,Male,35.0,Engineering Crew,S,England,,No
+1519,Male,26.0,Engineering Crew,S,England,,No
+1520,Male,18.0,Victualling Crew,S,England,,Yes
+1521,Male,18.0,Victualling Crew,S,England,,No
+1522,Male,32.0,Victualling Crew,B,England,,No
+1523,Male,26.0,Victualling Crew,B,Wales,,No
+1524,Male,33.0,Engineering Crew,S,England,,No
+1525,Male,29.0,Victualling Crew,B,England,,No
+1526,Male,39.0,Deck Crew,S,England,,No
+1527,Male,23.0,Engineering Crew,S,England,,No
+1528,Male,19.0,Victualling Crew,S,England,,No
+1529,Male,18.0,Restaurant Staff,S,England,,No
+1530,Male,35.0,Victualling Crew,B,England,,No
+1531,Male,20.0,Restaurant Staff,S,England,,No
+1532,Male,29.0,Victualling Crew,B,England,,No
+1533,Male,38.0,Victualling Crew,S,England,,No
+1534,Male,20.0,Restaurant Staff,S,England,,No
+1535,Male,27.0,Engineering Crew,S,England,,Yes
+1536,Male,37.0,Engineering Crew,S,England,,No
+1537,Male,30.0,Engineering Crew,S,England,,Yes
+1538,Male,34.0,Engineering Crew,S,England,,Yes
+1539,Male,49.0,Victualling Crew,S,England,,No
+1540,Male,39.0,Engineering Crew,B,England,,No
+1541,Male,44.0,Victualling Crew,B,England,,No
+1542,Male,27.0,Engineering Crew,S,Guyana,,No
+1543,Male,22.0,Engineering Crew,S,England,,Yes
+1544,Male,39.0,Victualling Crew,B,England,,No
+1545,Male,17.0,Restaurant Staff,S,Italy,,No
+1546,Male,35.0,Victualling Crew,B,England,,No
+1547,Male,23.0,Engineering Crew,S,England,,Yes
+1548,Male,20.0,Restaurant Staff,S,England,,No
+1549,Male,22.0,Victualling Crew,S,England,,No
+1550,Male,27.0,Engineering Crew,S,England,,No
+1551,Male,36.0,Engineering Crew,B,Ireland,,No
+1552,Male,48.0,Victualling Crew,S,England,,No
+1553,Male,38.0,Engineering Crew,S,England,,No
+1554,Male,24.0,Engineering Crew,B,India,,No
+1555,Male,33.0,Victualling Crew,S,England,,No
+1556,Male,41.0,Engineering Crew,S,England,,Yes
+1557,Male,22.0,Engineering Crew,S,England,,No
+1558,Male,44.0,Engineering Crew,S,England,,No
+1559,Male,23.0,Victualling Crew,S,England,,No
+1560,Male,23.0,Victualling Crew,S,England,,No
+1561,Male,39.0,Victualling Crew,S,England,,No
+1562,Male,39.0,Victualling Crew,S,Wales,,No
+1563,Male,48.0,Victualling Crew,S,England,,No
+1564,Male,23.0,Engineering Crew,S,England,,No
+1565,Male,29.0,Victualling Crew,S,England,,Yes
+1566,Male,34.0,Victualling Crew,S,England,,No
+1567,Male,18.0,Engineering Crew,B,Northern Ireland,,No
+1568,Male,43.0,Victualling Crew,B,England,,Yes
+1569,Male,25.0,Deck Crew,S,England,,Yes
+1570,Male,27.0,Deck Crew,S,England,,Yes
+1571,Male,27.0,Victualling Crew,B,England,,No
+1572,Male,33.0,Engineering Crew,S,England,,No
+1573,Male,38.0,Victualling Crew,B,England,,No
+1574,Male,22.0,Victualling Crew,B,England,,No
+1575,Male,39.0,Engineering Crew,B,England,,No
+1576,Male,37.0,Victualling Crew,B,England,,Yes
+1577,Male,30.0,Engineering Crew,S,England,,No
+1578,Male,29.0,Victualling Crew,B,England,,No
+1579,Male,42.0,Victualling Crew,S,England,,No
+1580,Male,33.0,Engineering Crew,S,England,,No
+1581,Male,39.0,Engineering Crew,S,England,,No
+1582,Male,30.0,Restaurant Staff,S,England,,No
+1583,Male,19.0,Victualling Crew,S,England,,No
+1584,Male,23.0,Restaurant Staff,S,England,,No
+1585,Male,21.0,Engineering Crew,S,England,,Yes
+1586,Male,29.0,Engineering Crew,B,England,,No
+1587,Male,52.0,Engineering Crew,S,England,,Yes
+1588,Male,24.0,Deck Crew,B,England,,Yes
+1589,Male,26.0,Victualling Crew,B,England,,No
+1590,Male,46.0,Deck Crew,B,Ireland,,Yes
+1591,Male,22.0,Victualling Crew,S,Wales,,Yes
+1592,Male,33.0,Victualling Crew,S,England,,No
+1593,Male,44.0,Victualling Crew,S,England,,No
+1594,Male,22.0,Engineering Crew,S,England,,No
+1595,Male,33.0,Engineering Crew,S,England,,No
+1596,Male,27.0,Deck Crew,S,England,,Yes
+1597,Male,37.0,Engineering Crew,B,England,,No
+1598,Male,27.0,Victualling Crew,S,England,,No
+1599,Male,28.0,Victualling Crew,S,England,,No
+1600,Male,30.0,Engineering Crew,S,England,,No
+1601,Male,30.0,Engineering Crew,B,Scotland,,No
+1602,Male,21.0,Engineering Crew,S,England,,Yes
+1603,Male,45.0,Victualling Crew,B,England,,No
+1604,Male,29.0,Engineering Crew,S,England,,Yes
+1605,Male,37.0,Restaurant Staff,S,England,,No
+1606,Male,32.0,Victualling Crew,S,England,,No
+1607,Male,26.0,Engineering Crew,S,England,,No
+1608,Male,36.0,Victualling Crew,S,England,,Yes
+1609,Male,31.0,Restaurant Staff,S,England,,No
+1610,Male,32.0,Victualling Crew,S,England,,No
+1611,Male,38.0,Victualling Crew,B,England,,No
+1612,Male,38.0,Victualling Crew,S,England,,No
+1613,Male,61.0,Engineering Crew,S,England,,Yes
+1614,Male,36.0,Engineering Crew,S,England,,No
+1615,Male,32.0,Engineering Crew,S,England,,No
+1616,Female,45.0,Victualling Crew,S,England,,Yes
+1617,Male,28.0,Victualling Crew,S,England,,No
+1618,Male,29.0,Engineering Crew,S,England,,No
+1619,Male,41.0,Engineering Crew,S,England,,No
+1620,Male,40.0,Victualling Crew,B,England,,No
+1621,Male,22.0,Engineering Crew,S,England,,No
+1622,Male,26.0,Engineering Crew,S,England,,No
+1623,Male,22.0,Engineering Crew,S,England,,No
+1624,Male,28.0,Engineering Crew,B,Northern Ireland,,Yes
+1625,Male,43.0,Engineering Crew,S,England,,No
+1626,Female,45.0,Victualling Crew,S,England,,Yes
+1627,Male,24.0,Restaurant Staff,S,England,,No
+1628,Male,24.0,Engineering Crew,S,England,,No
+1629,Male,30.0,Victualling Crew,S,England,,No
+1630,Male,29.0,Victualling Crew,S,England,,Yes
+1631,Male,37.0,Victualling Crew,S,United States,,No
+1632,Male,35.0,Engineering Crew,B,Northern Ireland,,Yes
+1633,Male,31.0,Deck Crew,B,England,,Yes
+1634,Male,22.0,Victualling Crew,S,England,,Yes
+1635,Male,23.0,Engineering Crew,S,England,,No
+1636,Male,41.0,Victualling Crew,S,England,,No
+1637,Male,32.0,Engineering Crew,S,England,,No
+1638,Male,47.0,Victualling Crew,S,England,,No
+1639,Male,25.0,Victualling Crew,B,England,,No
+1640,Male,54.0,Engineering Crew,S,Ireland,,No
+1641,Male,30.0,Engineering Crew,S,England,,No
+1642,Male,39.0,Deck Crew,S,England,,Yes
+1643,Male,21.0,Victualling Crew,S,England,,No
+1644,Male,21.0,Victualling Crew,S,England,,Yes
+1645,Male,40.0,Victualling Crew,B,England,,Yes
+1646,Male,24.0,Engineering Crew,S,England,,No
+1647,Male,19.0,Victualling Crew,S,England,,No
+1648,Male,17.0,Victualling Crew,S,England,,No
+1649,Male,29.0,Engineering Crew,S,England,,No
+1650,Male,17.0,Victualling Crew,S,England,,No
+1651,Male,39.0,Engineering Crew,S,England,,Yes
+1652,Male,40.0,Victualling Crew,S,England,,Yes
+1653,Male,38.0,Engineering Crew,B,England,,No
+1654,Male,54.0,Engineering Crew,S,England,,No
+1655,Male,32.0,Victualling Crew,S,England,,Yes
+1656,Male,21.0,Victualling Crew,S,England,,Yes
+1657,Male,34.0,Engineering Crew,B,Northern Ireland,,No
+1658,Male,23.0,Victualling Crew,S,England,,No
+1659,Male,52.0,Victualling Crew,S,England,,No
+1660,Male,43.0,Victualling Crew,S,England,,No
+1661,Male,45.0,Victualling Crew,B,England,,No
+1662,Male,24.0,Engineering Crew,S,England,,No
+1663,Male,22.0,Engineering Crew,S,England,,Yes
+1664,Male,30.0,Victualling Crew,S,England,,No
+1665,Male,43.0,Deck Crew,B,England,,Yes
+1666,Male,28.0,Engineering Crew,S,England,,Yes
+1667,Male,40.0,Victualling Crew,B,England,,No
+1668,Male,26.0,Victualling Crew,S,England,,No
+1669,Male,33.0,Engineering Crew,B,England,,No
+1670,Male,45.0,Engineering Crew,S,England,,No
+1671,Male,37.0,Victualling Crew,B,England,,No
+1672,Male,29.0,Deck Crew,S,England,,Yes
+1673,Male,36.0,Victualling Crew,S,England,,No
+1674,Male,25.0,Engineering Crew,S,England,,No
+1675,Male,43.0,Victualling Crew,B,England,,No
+1676,Male,40.0,Victualling Crew,S,England,,No
+1677,Male,36.0,Victualling Crew,S,England,,No
+1678,Male,31.0,Engineering Crew,S,England,,No
+1679,Male,25.0,Victualling Crew,S,England,,No
+1680,Male,19.0,Victualling Crew,B,England,,No
+1681,Male,29.0,Engineering Crew,B,England,,No
+1682,Male,26.0,Engineering Crew,S,England,,No
+1683,Male,46.0,Engineering Crew,B,England,,No
+1684,Male,43.0,Victualling Crew,S,England,,No
+1685,Male,29.0,Deck Crew,B,England,,Yes
+1686,Male,22.0,Victualling Crew,S,England,,No
+1687,Male,28.0,Victualling Crew,B,England,,No
+1688,Male,24.0,Victualling Crew,S,England,,No
+1689,Male,29.0,Deck Crew,B,England,,No
+1690,Male,29.0,Engineering Crew,S,England,,No
+1691,Male,15.0,Victualling Crew,S,England,,No
+1692,Male,40.0,Deck Crew,S,England,,Yes
+1693,Male,33.0,Deck Crew,S,England,,Yes
+1694,Male,23.0,Engineering Crew,S,England,,No
+1695,Male,36.0,Engineering Crew,B,England,,No
+1696,Male,38.0,Victualling Crew,B,England,,No
+1697,Male,31.0,Victualling Crew,B,England,,No
+1698,Male,34.0,Victualling Crew,S,England,,No
+1699,Male,18.0,Victualling Crew,S,England,,No
+1700,Male,32.0,Victualling Crew,S,England,,No
+1701,Male,53.0,Deck Crew,S,England,,Yes
+1702,Male,23.0,Engineering Crew,S,England,,Yes
+1703,Male,27.0,Engineering Crew,S,England,,No
+1704,Male,41.0,Engineering Crew,S,England,,No
+1705,Male,23.0,Engineering Crew,S,England,,Yes
+1706,Male,31.0,Victualling Crew,S,England,,No
+1707,Male,28.0,Deck Crew,B,England,,No
+1708,Male,19.0,Victualling Crew,S,England,,Yes
+1709,Male,31.0,Victualling Crew,S,England,,No
+1710,Male,19.0,Engineering Crew,S,England,,No
+1711,Male,21.0,Victualling Crew,S,England,,No
+1712,Male,20.0,Victualling Crew,S,England,,No
+1713,Male,33.0,Engineering Crew,S,England,,No
+1714,Male,30.0,Engineering Crew,S,England,,No
+1715,Male,22.0,Victualling Crew,B,England,,No
+1716,Male,59.0,Engineering Crew,S,England,,No
+1717,Male,38.0,Restaurant Staff,S,France,,No
+1718,Male,27.0,Engineering Crew,S,Wales,,No
+1719,Male,35.0,Victualling Crew,B,England,,No
+1720,Male,29.0,Restaurant Staff,S,England,,No
+1721,Male,28.0,Restaurant Staff,S,England,,No
+1722,Male,55.0,Victualling Crew,B,England,,No
+1723,Male,25.0,Victualling Crew,S,England,,No
+1724,Female,24.0,Victualling Crew,S,England,,Yes
+1725,Male,23.0,Deck Crew,B,England,,Yes
+1726,Male,38.0,Engineering Crew,S,England,,No
+1727,Male,41.0,Victualling Crew,B,England,,Yes
+1728,Male,17.0,Victualling Crew,S,England,,No
+1729,Male,37.0,Victualling Crew,S,England,,No
+1730,Male,29.0,Victualling Crew,S,England,,No
+1731,Male,32.0,Deck Crew,S,England,,Yes
+1732,Male,21.0,Victualling Crew,S,England,,No
+1733,Male,24.0,Restaurant Staff,S,England,,No
+1734,Male,32.0,Victualling Crew,B,England,,Yes
+1735,Male,31.0,Engineering Crew,S,England,,Yes
+1736,Male,38.0,Engineering Crew,S,England,,No
+1737,Male,30.0,Engineering Crew,S,England,,No
+1738,Male,40.0,Engineering Crew,S,England,,Yes
+1739,Male,44.0,Engineering Crew,S,England,,No
+1740,Male,25.0,Engineering Crew,S,England,,No
+1741,Male,30.0,Victualling Crew,S,England,,Yes
+1742,Male,18.0,Victualling Crew,S,England,,No
+1743,Male,23.0,Engineering Crew,B,Scotland,,No
+1744,Male,22.0,Engineering Crew,S,England,,Yes
+1745,Male,43.0,Engineering Crew,B,England,,No
+1746,Male,37.0,Engineering Crew,S,England,,No
+1747,Male,30.0,Victualling Crew,S,England,,No
+1748,Male,44.0,Engineering Crew,B,England,,No
+1749,Male,28.0,Victualling Crew,S,England,,No
+1750,Male,26.0,Engineering Crew,S,Scotland,,No
+1751,Male,36.0,Victualling Crew,B,England,,No
+1752,Male,34.0,Victualling Crew,S,Ireland,,No
+1753,Male,35.0,Victualling Crew,S,England,,No
+1754,Male,18.0,Victualling Crew,S,England,,No
+1755,Male,28.0,Victualling Crew,S,Ireland,,No
+1756,Male,20.0,Victualling Crew,S,England,,No
+1757,Male,42.0,Deck Crew,S,England,,No
+1758,Male,48.0,Victualling Crew,S,England,,No
+1759,Male,30.0,Engineering Crew,S,England,,No
+1760,Male,36.0,Victualling Crew,S,England,,No
+1761,Male,43.0,Engineering Crew,S,England,,No
+1762,Male,31.0,Victualling Crew,S,England,,No
+1763,Male,33.0,Victualling Crew,S,England,,No
+1764,Male,49.0,Victualling Crew,S,England,,Yes
+1765,Male,21.0,Victualling Crew,S,England,,No
+1766,Male,43.0,Engineering Crew,S,England,,Yes
+1767,Male,20.0,Victualling Crew,S,England,,No
+1768,Male,41.0,Engineering Crew,S,England,,No
+1769,Male,46.0,Victualling Crew,B,England,,No
+1770,Male,34.0,Victualling Crew,S,England,,No
+1771,Male,55.0,Victualling Crew,B,England,,No
+1772,Female,40.0,Victualling Crew,S,England,,Yes
+1773,Male,36.0,Victualling Crew,B,England,,No
+1774,Male,22.0,Victualling Crew,S,England,,No
+1775,Female,50.0,Victualling Crew,S,England,,Yes
+1776,Male,18.0,Engineering Crew,S,England,,No
+1777,Male,29.0,Victualling Crew,S,England,,Yes
+1778,Male,41.0,Deck Crew,S,England,,Yes
+1779,Male,35.0,Victualling Crew,S,England,,No
+1780,Male,25.0,Victualling Crew,B,United States,,No
+1781,Male,26.0,Victualling Crew,B,England,,No
+1782,Male,27.0,Victualling Crew,S,England,,Yes
+1783,Male,24.0,Victualling Crew,S,England,,No
+1784,Male,20.0,Engineering Crew,S,England,,No
+1785,Male,47.0,Engineering Crew,S,England,,No
+1786,Male,38.0,Deck Crew,B,England,,Yes
+1787,Male,30.0,Engineering Crew,S,England,,Yes
+1788,Male,40.0,Victualling Crew,B,England,,Yes
+1789,Male,41.0,Victualling Crew,B,England,,No
+1790,Male,29.0,Engineering Crew,S,England,,No
+1791,Male,33.0,Victualling Crew,S,England,,No
+1792,Male,31.0,Engineering Crew,S,England,,No
+1793,Male,36.0,Engineering Crew,S,England,,No
+1794,Male,20.0,Victualling Crew,S,England,,No
+1795,Male,37.0,Victualling Crew,S,England,,No
+1796,Male,29.0,Deck Crew,B,Wales,,Yes
+1797,Male,25.0,Deck Crew,S,England,,Yes
+1798,Male,31.0,Victualling Crew,B,England,,Yes
+1799,Male,45.0,Victualling Crew,S,England,,No
+1800,Male,26.0,Deck Crew,S,Ireland,,No
+1801,Male,24.0,Victualling Crew,S,England,,No
+1802,Male,34.0,Victualling Crew,S,England,,No
+1803,Male,32.0,Engineering Crew,B,Scotland,,No
+1804,Male,36.0,Victualling Crew,B,England,,No
+1805,Male,32.0,Engineering Crew,S,England,,Yes
+1806,Male,40.0,Victualling Crew,S,England,,No
+1807,Male,50.0,Victualling Crew,S,United States,,No
+1808,Male,27.0,Engineering Crew,S,England,,No
+1809,Male,27.0,Victualling Crew,S,Scotland,,No
+1810,Male,21.0,Victualling Crew,S,England,,No
+1811,Female,28.0,Victualling Crew,S,England,,Yes
+1812,Male,40.0,Engineering Crew,S,England,,No
+1813,Female,20.0,Restaurant Staff,S,England,,Yes
+1814,Female,39.0,Victualling Crew,S,Channel Islands,,Yes
+1815,Male,25.0,Engineering Crew,S,England,,No
+1816,Male,32.0,Engineering Crew,S,England,,Yes
+1817,Male,39.0,Engineering Crew,S,England,,No
+1818,Male,30.0,Deck Crew,S,England,,No
+1819,Male,29.0,Deck Crew,S,Wales,,No
+1820,Male,20.0,Restaurant Staff,S,England,,No
+1821,Male,25.0,Restaurant Staff,S,England,,Yes
+1822,Male,30.0,Deck Crew,B,England,,No
+1823,Male,22.0,Engineering Crew,S,England,,No
+1824,Male,59.0,Engineering Crew,S,England,,No
+1825,Male,31.0,Victualling Crew,B,England,,Yes
+1826,Male,28.0,Engineering Crew,S,England,,No
+1827,Male,53.0,Victualling Crew,B,England,,No
+1828,Male,25.0,Engineering Crew,S,England,,Yes
+1829,Male,38.0,Engineering Crew,S,England,,No
+1830,Male,23.0,Engineering Crew,S,,,No
+1831,Male,38.0,Victualling Crew,S,England,,No
+1832,Male,47.0,Deck Crew,S,Ireland,,Yes
+1833,Male,38.0,Engineering Crew,S,England,,No
+1834,Male,36.0,Victualling Crew,B,Scotland,,No
+1835,Male,37.0,Victualling Crew,S,England,,No
+1836,Male,29.0,Engineering Crew,S,England,,Yes
+1837,Male,34.0,Engineering Crew,S,England,,No
+1838,Male,30.0,Engineering Crew,S,England,,No
+1839,Male,36.0,Deck Crew,S,Ireland,,Yes
+1840,Male,17.0,Victualling Crew,S,England,,No
+1841,Male,38.0,Engineering Crew,S,England,,No
+1842,Male,21.0,Engineering Crew,S,England,,Yes
+1843,Male,30.0,Victualling Crew,B,England,,Yes
+1844,Female,40.0,Victualling Crew,S,England,,Yes
+1845,Male,23.0,Victualling Crew,B,England,,Yes
+1846,Male,21.0,Victualling Crew,B,England,,No
+1847,Male,36.0,Victualling Crew,B,England,,No
+1848,Male,44.0,Victualling Crew,B,England,,No
+1849,Male,26.0,Engineering Crew,B,Northern Ireland,,No
+1850,Male,32.0,Engineering Crew,S,England,,No
+1851,Male,22.0,Engineering Crew,B,Northern Ireland,,No
+1852,Male,34.0,Victualling Crew,S,England,,No
+1853,Male,27.0,Engineering Crew,B,Ireland,,No
+1854,Male,28.0,Victualling Crew,S,England,,No
+1855,Male,28.0,Engineering Crew,S,England,,No
+1856,Male,26.0,Engineering Crew,B,Scotland,,No
+1857,Male,32.0,Engineering Crew,B,Northern Ireland,,No
+1858,Male,51.0,Victualling Crew,S,England,,Yes
+1859,Male,46.0,Engineering Crew,S,England,,No
+1860,Male,53.0,Victualling Crew,B,Lebanon,,No
+1861,Male,19.0,Engineering Crew,S,England,,No
+1862,Male,20.0,Restaurant Staff,S,Spain,,No
+1863,Male,23.0,Restaurant Staff,S,England,,No
+1864,Male,24.0,Deck Crew,B,England,,No
+1865,Male,39.0,Victualling Crew,S,England,,No
+1866,Male,32.0,Deck Crew,S,England,,Yes
+1867,Male,29.0,Engineering Crew,S,England,,Yes
+1868,Male,22.0,Engineering Crew,S,England,,No
+1869,Male,44.0,Engineering Crew,S,England,,No
+1870,Male,42.0,Victualling Crew,S,England,,No
+1871,Male,27.0,Engineering Crew,S,England,,No
+1872,Male,26.0,Engineering Crew,S,England,,No
+1873,Male,30.0,Engineering Crew,S,England,,No
+1874,Male,28.0,Victualling Crew,B,England,,Yes
+1875,Male,23.0,Engineering Crew,S,England,,No
+1876,Male,36.0,Victualling Crew,B,England,,No
+1877,Male,24.0,Engineering Crew,B,Scotland,,No
+1878,Male,37.0,Victualling Crew,S,England,,No
+1879,Male,20.0,Victualling Crew,S,Scotland,,No
+1880,Male,39.0,Deck Crew,B,Scotland,,No
+1881,Male,42.0,Restaurant Staff,S,Italy,,No
+1882,Male,26.0,Victualling Crew,S,England,,Yes
+1883,Male,30.0,Engineering Crew,S,England,,No
+1884,Male,33.0,Engineering Crew,S,England,,No
+1885,Male,39.0,Victualling Crew,S,England,,No
+1886,Male,48.0,Deck Crew,B,Australia,,No
+1887,Male,46.0,Victualling Crew,S,England,,No
+1888,Male,35.0,Victualling Crew,S,England,,Yes
+1889,Male,30.0,Engineering Crew,S,Scotland,,No
+1890,Male,42.0,Engineering Crew,S,England,,No
+1891,Male,22.0,Engineering Crew,S,England,,No
+1892,Male,21.0,Engineering Crew,S,England,,No
+1893,Male,30.0,Engineering Crew,S,England,,Yes
+1894,Male,30.0,Engineering Crew,S,England,,Yes
+1895,Male,29.0,Engineering Crew,S,England,,Yes
+1896,Male,44.0,Victualling Crew,B,England,,No
+1897,Male,31.0,Engineering Crew,S,England,,No
+1898,Male,27.0,Victualling Crew,S,England,,No
+1899,Male,32.0,Engineering Crew,S,England,,Yes
+1900,Male,27.0,Deck Crew,B,Channel Islands,,Yes
+1901,Male,63.0,Deck Crew,B,England,,No
+1902,Male,31.0,Victualling Crew,S,England,,No
+1903,Male,39.0,Victualling Crew,S,Scotland,,No
+1904,Male,32.0,Victualling Crew,B,England,,No
+1905,Male,27.0,Deck Crew,S,England,,Yes
+1906,Male,36.0,Engineering Crew,S,England,,Yes
+1907,Male,43.0,Victualling Crew,S,Wales,,No
+1908,Male,17.0,Victualling Crew,S,England,,No
+1909,Male,19.0,Restaurant Staff,S,England,,No
+1910,Male,32.0,Engineering Crew,S,England,,No
+1911,Male,32.0,Engineering Crew,S,England,,No
+1912,Male,29.0,Engineering Crew,S,England,,No
+1913,Male,29.0,Victualling Crew,S,England,,No
+1914,Male,45.0,Engineering Crew,B,England,,No
+1915,Male,37.0,Victualling Crew,S,England,,No
+1916,Male,27.0,Engineering Crew,B,England,,No
+1917,Male,18.0,Victualling Crew,S,England,,No
+1918,Male,45.0,Deck Crew,S,England,,Yes
+1919,Male,24.0,Victualling Crew,S,England,,No
+1920,Male,28.0,Engineering Crew,S,England,,Yes
+1921,Male,25.0,Victualling Crew,S,England,,Yes
+1922,Male,21.0,Restaurant Staff,S,England,,No
+1923,Male,39.0,Engineering Crew,S,England,,Yes
+1924,Male,34.0,Victualling Crew,S,England,,No
+1925,Male,31.0,Victualling Crew,S,England,,No
+1926,Male,49.0,Victualling Crew,B,England,,No
+1927,Male,20.0,Restaurant Staff,S,England,,No
+1928,Male,17.0,Restaurant Staff,S,England,,No
+1929,Male,22.0,Victualling Crew,S,England,,No
+1930,Male,37.0,Deck Crew,B,England,,Yes
+1931,Male,20.0,Restaurant Staff,S,England,,No
+1932,Male,48.0,Victualling Crew,S,England,,No
+1933,Male,32.0,Victualling Crew,S,England,,No
+1934,Male,19.0,Engineering Crew,S,England,,Yes
+1935,Male,23.0,Engineering Crew,S,England,,No
+1936,Male,26.0,Deck Crew,S,England,,Yes
+1937,Male,25.0,Victualling Crew,S,England,,No
+1938,Male,30.0,Victualling Crew,S,Germany,,Yes
+1939,Male,23.0,Victualling Crew,B,England,,Yes
+1940,Male,27.0,Engineering Crew,S,England,,No
+1941,Male,25.0,Victualling Crew,B,England,,No
+1942,Male,35.0,Restaurant Staff,S,England,,No
+1943,Male,17.0,Restaurant Staff,S,England,,No
+1944,Male,33.0,Restaurant Staff,S,England,,No
+1945,Male,25.0,Engineering Crew,S,England,,No
+1946,Male,34.0,Deck Crew,B,England,,Yes
+1947,Male,18.0,Victualling Crew,S,England,,No
+1948,Male,24.0,Engineering Crew,S,England,,Yes
+1949,Male,28.0,Restaurant Staff,S,England,,No
+1950,Male,33.0,Deck Crew,S,Channel Islands,,Yes
+1951,Male,33.0,Engineering Crew,S,England,,No
+1952,Male,36.0,Victualling Crew,S,England,,No
+1953,Male,34.0,Victualling Crew,S,England,,No
+1954,Male,22.0,Victualling Crew,S,England,,Yes
+1955,Male,30.0,Engineering Crew,S,England,,Yes
+1956,Male,23.0,Victualling Crew,S,England,,Yes
+1957,Male,20.0,Engineering Crew,S,England,,No
+1958,Male,17.0,Restaurant Staff,S,England,,No
+1959,Female,36.0,Victualling Crew,S,England,,Yes
+1960,Male,23.0,Victualling Crew,S,England,,No
+1961,Male,24.0,Engineering Crew,S,England,,Yes
+1962,Male,21.0,Victualling Crew,S,England,,Yes
+1963,Male,46.0,Victualling Crew,B,England,,No
+1964,Male,22.0,Engineering Crew,S,England,,No
+1965,Male,23.0,Victualling Crew,S,England,,No
+1966,Male,20.0,Victualling Crew,S,England,,Yes
+1967,Male,31.0,Engineering Crew,S,England,,No
+1968,Male,22.0,Engineering Crew,S,England,,Yes
+1969,Male,44.0,Victualling Crew,B,England,,No
+1970,Male,29.0,Victualling Crew,S,England,,No
+1971,Male,29.0,Engineering Crew,S,England,,Yes
+1972,Male,50.0,Victualling Crew,B,England,,No
+1973,Male,38.0,Victualling Crew,B,Channel Islands,,No
+1974,Male,21.0,Restaurant Staff,S,England,,No
+1975,Male,32.0,Victualling Crew,B,England,,Yes
+1976,Male,20.0,Engineering Crew,S,England,,No
+1977,Male,55.0,Victualling Crew,S,England,,No
+1978,Male,34.0,Engineering Crew,S,England,,No
+1979,Male,30.0,Engineering Crew,S,England,,No
+1980,Male,31.0,Victualling Crew,B,England,,No
+1981,Male,22.0,Restaurant Staff,S,England,,No
+1982,Male,32.0,Engineering Crew,S,England,,Yes
+1983,Male,25.0,Victualling Crew,S,England,,No
+1984,Male,19.0,Victualling Crew,S,England,,No
+1985,Male,30.0,Engineering Crew,S,England,,No
+1986,Male,36.0,Engineering Crew,S,England,,No
+1987,Male,22.0,Victualling Crew,S,England,,No
+1988,Male,30.0,Victualling Crew,S,England,,No
+1989,Male,22.0,Restaurant Staff,S,England,,No
+1990,Male,29.0,Victualling Crew,S,England,,No
+1991,Male,19.0,Victualling Crew,S,England,,No
+1992,Male,37.0,Victualling Crew,B,England,,No
+1993,Male,40.0,Victualling Crew,B,Wales,,No
+1994,Male,35.0,Engineering Crew,S,England,,No
+1995,Female,41.0,Victualling Crew,S,England,,Yes
+1996,Male,30.0,Victualling Crew,S,England,,No
+1997,Female,41.0,Victualling Crew,S,England,,Yes
+1998,Male,31.0,Victualling Crew,S,England,,No
+1999,Male,27.0,Victualling Crew,S,Ireland,,No
+2000,Male,36.0,Victualling Crew,S,England,,Yes
+2001,Male,23.0,Restaurant Staff,S,England,,No
+2002,Male,26.0,Engineering Crew,B,England,,No
+2003,Male,49.0,Restaurant Staff,S,England,,No
+2004,Male,31.0,Victualling Crew,B,England,,No
+2005,Male,32.0,Deck Crew,B,England,,Yes
+2006,Male,24.0,Engineering Crew,S,England,,No
+2007,Male,58.0,Victualling Crew,B,England,,Yes
+2008,Male,17.0,Victualling Crew,S,England,,No
+2009,Male,27.0,Engineering Crew,S,England,,No
+2010,Male,28.0,Victualling Crew,S,Channel Islands,,No
+2011,Male,33.0,Victualling Crew,S,Canada,,Yes
+2012,Male,24.0,Restaurant Staff,S,Italy,,No
+2013,Male,25.0,Restaurant Staff,S,England,,No
+2014,Male,47.0,Victualling Crew,S,Wales,,No
+2015,Male,30.0,Engineering Crew,S,England,,No
+2016,Male,24.0,Restaurant Staff,S,England,,No
+2017,Male,26.0,Victualling Crew,S,England,,No
+2018,Male,22.0,Engineering Crew,S,England,,No
+2019,Male,23.0,Engineering Crew,S,England,,No
+2020,Male,23.0,Engineering Crew,S,England,,No
+2021,Male,23.0,Victualling Crew,S,England,,Yes
+2022,Male,31.0,Deck Crew,S,England,,No
+2023,Male,33.0,Deck Crew,S,England,,Yes
+2024,Male,42.0,Restaurant Staff,S,Italy,,No
+2025,Male,41.0,Engineering Crew,S,Northern Ireland,,No
+2026,Male,28.0,Engineering Crew,S,England,,Yes
+2027,Male,20.0,Victualling Crew,S,England,,No
+2028,Male,55.0,Victualling Crew,S,England,,No
+2029,Male,25.0,Victualling Crew,S,England,,No
+2030,Male,24.0,Engineering Crew,S,England,,Yes
+2031,Male,40.0,Engineering Crew,S,England,,No
+2032,Male,31.0,Engineering Crew,S,England,,Yes
+2033,Male,24.0,Restaurant Staff,S,England,,No
+2034,Male,25.0,Victualling Crew,S,England,,Yes
+2035,Male,42.0,Victualling Crew,S,England,,No
+2036,Male,40.0,Victualling Crew,B,England,,No
+2037,Male,32.0,Engineering Crew,S,England,,No
+2038,Male,20.0,Engineering Crew,S,England,,Yes
+2039,Male,32.0,Engineering Crew,S,England,,No
+2040,Male,25.0,Engineering Crew,S,England,,Yes
+2041,Male,19.0,Engineering Crew,S,England,,No
+2042,Male,29.0,Victualling Crew,B,England,,No
+2043,Male,31.0,Victualling Crew,S,England,,Yes
+2044,Male,24.0,Victualling Crew,S,England,,No
+2045,Male,37.0,Victualling Crew,S,England,,No
+2046,Male,37.0,Deck Crew,S,Northern Ireland,,No
+2047,Male,23.0,Victualling Crew,S,England,,No
+2048,Male,23.0,Engineering Crew,S,England,,No
+2049,Male,41.0,Victualling Crew,B,England,,No
+2050,Male,33.0,Victualling Crew,S,England,,No
+2051,Male,36.0,Victualling Crew,B,England,,No
+2052,Female,28.0,Victualling Crew,S,Northern Ireland,,Yes
+2053,Male,31.0,Engineering Crew,B,England,,No
+2054,Female,30.0,Victualling Crew,S,England,,Yes
+2055,Male,40.0,Engineering Crew,S,England,,No
+2056,Male,29.0,Victualling Crew,B,Scotland,,No
+2057,Male,62.0,Deck Crew,S,England,,No
+2058,Male,22.0,Engineering Crew,S,England,,No
+2059,Female,45.0,Victualling Crew,S,England,,Yes
+2060,Male,40.0,Victualling Crew,S,England,,No
+2061,Male,38.0,Victualling Crew,S,England,,No
+2062,Male,27.0,Engineering Crew,S,England,,No
+2063,Male,20.0,Victualling Crew,B,England,,No
+2064,Male,39.0,Engineering Crew,B,Scotland,,No
+2065,Male,24.0,Victualling Crew,S,England,,No
+2066,Male,35.0,Victualling Crew,S,,,No
+2067,Male,33.0,Victualling Crew,S,England,,No
+2068,Male,26.0,Deck Crew,S,England,,No
+2069,Female,22.0,Victualling Crew,S,England,,No
+2070,Male,41.0,Engineering Crew,S,England,,No
+2071,Male,26.0,Engineering Crew,S,England,,No
+2072,Male,21.0,Engineering Crew,S,England,,Yes
+2073,Male,36.0,Engineering Crew,S,England,,Yes
+2074,Male,38.0,Victualling Crew,S,England,,No
+2075,Male,31.0,Engineering Crew,S,England,,No
+2076,Female,47.0,Victualling Crew,S,England,,Yes
+2077,Male,36.0,Victualling Crew,B,England,,No
+2078,Male,30.0,Engineering Crew,S,,,No
+2079,Male,28.0,Victualling Crew,B,Scotland,,Yes
+2080,Male,20.0,Engineering Crew,S,England,,No
+2081,Male,33.0,Victualling Crew,S,England,,No
+2082,Male,29.0,Victualling Crew,S,England,,No
+2083,Male,25.0,Engineering Crew,S,England,,Yes
+2084,Male,19.0,Victualling Crew,S,England,,No
+2085,Male,35.0,Victualling Crew,S,England,,No
+2086,Male,34.0,Victualling Crew,B,England,,No
+2087,Male,31.0,Victualling Crew,B,England,,No
+2088,Male,28.0,Engineering Crew,S,England,,No
+2089,Male,25.0,Engineering Crew,S,England,,No
+2090,Male,48.0,Victualling Crew,B,Northern Ireland,,No
+2091,Male,45.0,Victualling Crew,B,England,,No
+2092,Male,24.0,Deck Crew,S,England,,Yes
+2093,Male,20.0,Victualling Crew,S,England,,No
+2094,Male,24.0,Deck Crew,S,England,,No
+2095,Male,22.0,Victualling Crew,S,England,,No
+2096,Male,40.0,Deck Crew,S,England,,No
+2097,Male,24.0,Engineering Crew,S,England,,Yes
+2098,Male,42.0,Engineering Crew,S,England,,No
+2099,Male,49.0,Engineering Crew,S,England,,No
+2100,Male,19.0,Victualling Crew,S,England,,No
+2101,Male,28.0,Engineering Crew,S,England,,Yes
+2102,Male,32.0,Victualling Crew,S,England,,No
+2103,Male,19.0,Deck Crew,S,England,,No
+2104,Male,27.0,Victualling Crew,S,England,,Yes
+2105,Male,23.0,Restaurant Staff,S,England,,No
+2106,Male,35.0,Victualling Crew,S,England,,No
+2107,Male,17.0,Victualling Crew,S,England,,No
+2108,Male,46.0,Victualling Crew,S,England,,Yes
+2109,Male,23.0,Victualling Crew,S,England,,Yes
+2110,Male,30.0,Victualling Crew,B,England,,Yes
+2111,Male,24.0,Engineering Crew,S,England,,No
+2112,Male,25.0,Victualling Crew,B,England,,No
+2113,Male,35.0,Engineering Crew,S,England,,Yes
+2114,Male,39.0,Victualling Crew,S,England,,No
+2115,Male,25.0,Victualling Crew,S,England,,No
+2116,Male,44.0,Engineering Crew,S,England,,Yes
+2117,Male,25.0,Engineering Crew,S,England,,Yes
+2118,Male,27.0,Restaurant Staff,S,England,,No
+2119,Male,31.0,Engineering Crew,S,England,,No
+2120,Male,29.0,Victualling Crew,B,England,,Yes
+2121,Male,28.0,Victualling Crew,S,England,,No
+2122,Male,30.0,Victualling Crew,S,Scotland,,No
+2123,Male,32.0,Engineering Crew,S,England,,No
+2124,Male,39.0,Engineering Crew,S,England,,Yes
+2125,Male,37.0,Engineering Crew,B,Ireland,,No
+2126,Male,42.0,Victualling Crew,S,England,,No
+2127,Male,28.0,Victualling Crew,B,England,,No
+2128,Male,17.0,Restaurant Staff,S,England,,No
+2129,Male,20.0,Restaurant Staff,S,Italy,,No
+2130,Male,35.0,Restaurant Staff,S,England,,No
+2131,Male,38.0,Engineering Crew,S,Netherlands,,No
+2132,Male,36.0,Engineering Crew,S,England,,No
+2133,Male,38.0,Victualling Crew,S,England,,No
+2134,Male,33.0,Engineering Crew,S,England,,No
+2135,Male,34.0,Engineering Crew,S,England,,No
+2136,Male,21.0,Restaurant Staff,S,England,,No
+2137,Male,32.0,Deck Crew,S,Channel Islands,,Yes
+2138,Male,19.0,Restaurant Staff,S,England,,No
+2139,Male,18.0,Restaurant Staff,S,England,,No
+2140,Male,25.0,Restaurant Staff,S,Italy,,No
+2141,Male,35.0,Restaurant Staff,S,England,,No
+2142,Male,37.0,Victualling Crew,S,England,,No
+2143,Female,36.0,Victualling Crew,S,England,,No
+2144,Male,48.0,Victualling Crew,B,England,,No
+2145,Female,32.0,Victualling Crew,S,Ireland,,No
+2146,Male,23.0,Engineering Crew,B,England,,No
+2147,Male,34.0,Victualling Crew,B,England,,No
+2148,Male,31.0,Engineering Crew,S,England,,No
+2149,Male,40.0,Victualling Crew,B,England,,No
+2150,Male,37.0,Victualling Crew,S,England,,Yes
+2151,Male,40.0,Engineering Crew,S,England,,No
+2152,Male,37.0,Victualling Crew,B,England,,No
+2153,Male,26.0,Victualling Crew,S,England,,No
+2154,Male,26.0,Engineering Crew,S,England,,No
+2155,Male,15.0,Victualling Crew,S,England,,No
+2156,Male,27.0,Engineering Crew,S,England,,No
+2157,Male,25.0,Victualling Crew,B,England,,No
+2158,Male,31.0,Engineering Crew,S,England,,No
+2159,Male,50.0,Victualling Crew,B,England,,No
+2160,Male,28.0,Engineering Crew,S,England,,No
+2161,Male,52.0,Victualling Crew,S,United States,,Yes
+2162,Male,21.0,Victualling Crew,S,England,,No
+2163,Male,30.0,Deck Crew,B,England,,Yes
+2164,Male,30.0,Victualling Crew,B,England,,Yes
+2165,Male,29.0,Victualling Crew,B,England,,Yes
+2166,Male,18.0,Victualling Crew,S,England,,Yes
+2167,Male,21.0,Engineering Crew,S,England,,No
+2168,Male,32.0,Engineering Crew,S,England,,Yes
+2169,Male,37.0,Victualling Crew,S,England,,No
+2170,Male,27.0,Victualling Crew,S,England,,No
+2171,Male,28.0,Engineering Crew,S,England,,No
+2172,Male,32.0,Victualling Crew,B,Australia,,No
+2173,Male,23.0,Engineering Crew,S,England,,Yes
+2174,Male,39.0,Victualling Crew,S,England,,No
+2175,Male,37.0,Victualling Crew,S,England,,Yes
+2176,Male,39.0,Deck Crew,S,England,,No
+2177,Male,42.0,Victualling Crew,S,England,,No
+2178,Male,26.0,Engineering Crew,S,England,,No
+2179,Male,28.0,Victualling Crew,S,England,,Yes
+2180,Male,35.0,Victualling Crew,S,Ireland,,No
+2181,Male,59.0,Victualling Crew,S,England,,No
+2182,Male,34.0,Victualling Crew,S,England,,No
+2183,Male,28.0,Engineering Crew,B,England,,No
+2184,Male,53.0,Engineering Crew,S,England,,No
+2185,Male,38.0,Victualling Crew,S,England,,Yes
+2186,Male,36.0,Victualling Crew,S,England,,No
+2187,Male,39.0,Engineering Crew,S,England,,No
+2188,Male,31.0,Victualling Crew,S,England,,Yes
+2189,Male,39.0,Victualling Crew,S,Austria,,No
+2190,Male,37.0,Engineering Crew,S,England,,No
+2191,Male,35.0,Engineering Crew,S,England,,No
+2192,Male,40.0,Engineering Crew,S,England,,No
+2193,Male,31.0,Engineering Crew,S,England,,No
+2194,Male,49.0,Victualling Crew,S,England,,No
+2195,Male,41.0,Victualling Crew,S,United States,,No
+2196,Male,45.0,Victualling Crew,S,England,,No
+2197,Male,37.0,Engineering Crew,S,England,,No
+2198,Male,19.0,Victualling Crew,B,England,,No
+2199,Male,24.0,Victualling Crew,S,England,,No
+2200,Male,40.0,Victualling Crew,S,England,,Yes
+2201,Male,26.0,Engineering Crew,S,England,,No
+2202,Male,41.0,Deck Crew,B,England,,Yes
+2203,Male,40.0,Victualling Crew,S,England,,Yes
+2204,Male,32.0,Engineering Crew,S,England,,No
+2205,Male,20.0,Restaurant Staff,S,England,,No
+2206,Male,26.0,Restaurant Staff,S,England,,No
